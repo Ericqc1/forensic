@@ -1,13 +1,8 @@
 {
-  "generated_at": "2026-11-29T19:50:53.320646+00:00",
+  "generated_at": "2026-12-01T00:48:46.488597+00:00",
   "label": "Books",
-  "count": 15,
-  "errors": [
-    {
-      "query": "children parental addiction recovery",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
-    }
-  ],
+  "count": 20,
+  "errors": [],
   "items": [
     {
       "title": "Family Lies",
@@ -28,6 +23,15 @@
       "query": "addiction psychology family"
     },
     {
+      "title": "Mommy's in Recovery, and So Am I",
+      "authors": "P. Casey Arrillaga, Skye Hilton",
+      "published": "2025",
+      "link": "https://openlibrary.org/works/OL42556825W",
+      "description": "",
+      "thumbnail": "",
+      "query": "children parental addiction recovery"
+    },
+    {
       "title": "Addicted to Love and Acceptance - Your Journey to Freedom",
       "authors": "Maria Reed",
       "published": "2024",
@@ -35,6 +39,15 @@
       "description": "",
       "thumbnail": "",
       "query": "addiction psychology family"
+    },
+    {
+      "title": "Mommy Drinks Too Much",
+      "authors": "P. Casey Arrillaga, Skye Hilton",
+      "published": "2024",
+      "link": "https://openlibrary.org/works/OL38676182W",
+      "description": "",
+      "thumbnail": "",
+      "query": "children parental addiction recovery"
     },
     {
       "title": "Family Guest",
@@ -82,6 +95,15 @@
       "query": "substance use disorder treatment family systems"
     },
     {
+      "title": "Sober Mom's Guide to Recovery",
+      "authors": "Rosemary O'Connor, Graubart Michael",
+      "published": "2015",
+      "link": "https://openlibrary.org/works/OL21104983W",
+      "description": "",
+      "thumbnail": "",
+      "query": "children parental addiction recovery"
+    },
+    {
       "title": "survival companion for medical students, graduates and interns",
       "authors": "",
       "published": "2014",
@@ -116,6 +138,24 @@
       "description": "",
       "thumbnail": "https://covers.openlibrary.org/b/id/7266910-M.jpg",
       "query": "substance use disorder treatment family systems"
+    },
+    {
+      "title": "Therapeutic justice and addicted parents",
+      "authors": "Heidee Eileen McMillin",
+      "published": "2012",
+      "link": "https://openlibrary.org/works/OL16490089W",
+      "description": "",
+      "thumbnail": "",
+      "query": "children parental addiction recovery"
+    },
+    {
+      "title": "Its Not About You Except When It Is A Field Manual For Parents Of Addicted Children",
+      "authors": "Barbara Victoria",
+      "published": "2012",
+      "link": "https://openlibrary.org/works/OL17438016W",
+      "description": "",
+      "thumbnail": "https://covers.openlibrary.org/b/id/7578344-M.jpg",
+      "query": "children parental addiction recovery"
     },
     {
       "title": "Representing the substance addicted client",
