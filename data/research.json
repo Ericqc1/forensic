@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-02T09:56:40.492550+00:00",
+  "generated_at": "2026-12-03T14:19:01.917904+00:00",
   "label": "Peer-Reviewed Research",
   "count": 40,
   "errors": [],
   "items": [
+    {
+      "title": "Examining utilization of Peer Recovery Support Services in a child welfare system: Characteristics associated with enrollment, treatment initiation, and successful program completion.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42893771/",
+      "journal": "Journal of substance use and addiction treatment",
+      "authors": "Lilleston P, Hyk J, Cavella M",
+      "published": "2027 Jan",
+      "query": "parental addiction child welfare outcomes"
+    },
+    {
+      "title": "Association between medications for opioid use disorder and child removals.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42759706/",
+      "journal": "Journal of substance use and addiction treatment",
+      "authors": "Quast T, Bright M, Lofwall MR et al.",
+      "published": "2027 Jan",
+      "query": "parental addiction child welfare outcomes"
+    },
+    {
+      "title": "Latent profiles of addictive-like behaviors: a person-centered analysis of risk and protective factors among adolescents.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43067258/",
+      "journal": "Addictive behaviors",
+      "authors": "Efrati Y",
+      "published": "2027 Feb",
+      "query": "children of parents with substance use disorder"
+    },
     {
       "title": "The impact of opioid misuse on fetal and pediatric populations: a systematic umbrella review.",
       "link": "https://pubmed.ncbi.nlm.nih.gov/43099750/",
@@ -19,22 +43,6 @@
       "authors": "McCormick-Cisse MN, Homish DL, Haney AM et al.",
       "published": "2026 Sep 22",
       "query": "family drug treatment court effectiveness"
-    },
-    {
-      "title": "Association between medications for opioid use disorder and child removals.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42759706/",
-      "journal": "Journal of substance use and addiction treatment",
-      "authors": "Quast T, Bright M, Lofwall MR et al.",
-      "published": "2026 Sep 18",
-      "query": "parental addiction child welfare outcomes"
-    },
-    {
-      "title": "Early-Age alcohol initiation increases the risk of mental disorders in children and adolescents: a longitudinal cohort study.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43045690/",
-      "journal": "Translational psychiatry",
-      "authors": "Ran M, Wang Z, Jin M et al.",
-      "published": "2026 Oct 8",
-      "query": "children of parents with substance use disorder"
     },
     {
       "title": "Working with goals in youth mental health and substance use service: A review of current practice guidelines and recommendations.",
@@ -67,14 +75,6 @@
       "authors": "Evans EA, Stopka TJ, Pivovarova E et al.",
       "published": "2026 Oct 23",
       "query": "family drug treatment court effectiveness"
-    },
-    {
-      "title": "Examining utilization of Peer Recovery Support Services in a child welfare system: Characteristics associated with enrollment, treatment initiation, and successful program completion.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42893771/",
-      "journal": "Journal of substance use and addiction treatment",
-      "authors": "Lilleston P, Hyk J, Cavella M",
-      "published": "2026 Oct 18",
-      "query": "parental addiction child welfare outcomes"
     },
     {
       "title": "Maternal Anxiety Symptoms, Sensory Processing, and Play Performance in Children Aged 4-6 Years with Autism Spectrum Disorder: A Cross-Sectional Study.",
