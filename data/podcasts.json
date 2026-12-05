@@ -1,31 +1,15 @@
 {
-  "generated_at": "2026-12-04T20:14:44.182889+00:00",
+  "generated_at": "2026-12-05T19:46:13.860634+00:00",
   "label": "Podcasts",
   "count": 24,
   "errors": [],
   "items": [
-    {
-      "title": "Sex & Porn Addiction Recovery with Russell Beebe",
-      "artist": "Russell Beebe",
-      "link": "https://podcasts.apple.com/us/podcast/sex-porn-addiction-recovery-with-russell-beebe/id6796367473?uo=4",
-      "feed_url": "https://rss.buzzsprout.com/2630289.rss",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/db/75/92db7506-213d-6e41-927e-09885944ef4a/mza_7077908035013433742.jpg/100x100bb.jpg",
-      "query": "addiction recovery"
-    },
     {
       "title": "Addiction Recovery- Living The Program",
       "artist": "Roy Nichols",
       "link": "https://podcasts.apple.com/us/podcast/addiction-recovery-living-the-program/id1497164303?uo=4",
       "feed_url": "https://anchor.fm/s/13158110/podcast/rss",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/77/6a/4b/776a4b10-d3f6-142d-30ed-9f8ddf704fc5/mza_12011560638102702388.jpg/100x100bb.jpg",
-      "query": "addiction recovery"
-    },
-    {
-      "title": "Recoverycast: Mental Health & Addiction Recovery Stories",
-      "artist": "Recovery.com",
-      "link": "https://podcasts.apple.com/us/podcast/recoverycast-mental-health-addiction-recovery-stories/id1805203382?uo=4",
-      "feed_url": "https://rss.buzzsprout.com/2465151.rss",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/29/fa/aa29faf2-f816-d76b-ce46-934c952dce8b/mza_8494426437761325081.jpg/100x100bb.jpg",
       "query": "addiction recovery"
     },
     {
@@ -37,11 +21,27 @@
       "query": "addiction recovery"
     },
     {
+      "title": "Recoverycast: Mental Health & Addiction Recovery Stories",
+      "artist": "Recovery.com",
+      "link": "https://podcasts.apple.com/us/podcast/recoverycast-mental-health-addiction-recovery-stories/id1805203382?uo=4",
+      "feed_url": "https://rss.buzzsprout.com/2465151.rss",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/29/fa/aa29faf2-f816-d76b-ce46-934c952dce8b/mza_8494426437761325081.jpg/100x100bb.jpg",
+      "query": "addiction recovery"
+    },
+    {
       "title": "From Sobriety To Recovery: An Addiction Recovery Podcast",
       "artist": "Jesse Mogle",
       "link": "https://podcasts.apple.com/us/podcast/from-sobriety-to-recovery-an-addiction-recovery-podcast/id1448326367?uo=4",
       "feed_url": "https://feed.podbean.com/fromsobrietytorecovery/feed.xml",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/dc/9a/76/dc9a7604-0119-08d7-982e-29ce8e1d512b/mza_4549442706731018943.png/100x100bb.jpg",
+      "query": "addiction recovery"
+    },
+    {
+      "title": "Sex & Porn Addiction Recovery with Russell Beebe",
+      "artist": "Russell Beebe",
+      "link": "https://podcasts.apple.com/us/podcast/sex-porn-addiction-recovery-with-russell-beebe/id6796367473?uo=4",
+      "feed_url": "https://rss.buzzsprout.com/2630289.rss",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/db/75/92db7506-213d-6e41-927e-09885944ef4a/mza_7077908035013433742.jpg/100x100bb.jpg",
       "query": "addiction recovery"
     },
     {

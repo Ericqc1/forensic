@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:12:03.380828+00:00",
+  "generated_at": "2026-12-05T19:45:08.551851+00:00",
   "label": "Peer-Reviewed Research",
   "count": 40,
   "errors": [],
@@ -19,14 +19,6 @@
       "authors": "Quast T, Bright M, Lofwall MR et al.",
       "published": "2027 Jan",
       "query": "parental addiction child welfare outcomes"
-    },
-    {
-      "title": "Latent profiles of addictive-like behaviors: a person-centered analysis of risk and protective factors among adolescents.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43067258/",
-      "journal": "Addictive behaviors",
-      "authors": "Efrati Y",
-      "published": "2027 Feb",
-      "query": "children of parents with substance use disorder"
     },
     {
       "title": "The impact of opioid misuse on fetal and pediatric populations: a systematic umbrella review.",
@@ -186,6 +178,14 @@
       "journal": "Maternal and child health journal",
       "authors": "Newell S, Alali K, Lanzillotta J",
       "published": "2026 Dec 1",
+      "query": "children of parents with substance use disorder"
+    },
+    {
+      "title": "The Right to Recover, the Right to Parent: Reproductive Justice and Family-Centered Care.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43138025/",
+      "journal": "Journal of psychosocial nursing and mental health services",
+      "authors": "McGlothen-Bell K",
+      "published": "2026 Dec",
       "query": "children of parents with substance use disorder"
     },
     {
