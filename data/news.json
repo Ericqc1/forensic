@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:44:58.583663+00:00",
+  "generated_at": "2026-12-06T19:45:13.981956+00:00",
   "label": "News",
   "count": 40,
   "errors": [],
@@ -21,6 +21,14 @@
       "query": "\"child welfare\" \"substance exposed newborn\""
     },
     {
+      "title": "Kansas launching foster care Family Treatment Court court - thebeaconnews.org",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1VoamlXZi1Gb255b2U0bVJ6RXZzbGdfQW9ZR1RYU1QyVmlHeHpkSDhIc0xWTl9PSkZqSE44dS1EdGRzVFdpSm9RWnlIUXdxblpFdkwwZWhuWGk4bFVVLWRleHUxTnR6UVdQMXc3ZEhkTF8zRUNwMWhJMUlHN3hOUTVXN3N4S3pvSFA5QnktVTg?oc=5",
+      "source": "thebeaconnews.org",
+      "published": "Wed, 21 Feb 2024 08:00:00 GMT",
+      "summary": "Kansas launching foster care Family Treatment Court court  thebeaconnews.org",
+      "query": "\"family drug court\" OR \"family treatment court\""
+    },
+    {
       "title": "ACLU, New Mexico lawmakers petition state Supreme Court to block infant-removal policy - Source New Mexico",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2IwenlQeTYzTVFsQnRTMHF2Qnhuc1Fadkw4d0VxazkxR2QyUFc0dk5iYk9XcVVDODNzRzliMi1zSlhYMXlxZVRHOHpVZmMwNHpNRURGNDlaZ0htT2xZbkJqQU9sSlVxUzhRTGV4TEUyc1RTelRHZlc5ajJKSWhSbzItQ2JxSW44Y3pCdE1zWG1KNFdCcU5QTEJXNWFDZEJFZHBab0Q3YUVjV2s1OGwtVUNYMVJEM1p3Y2c?oc=5",
       "source": "Source New Mexico",
@@ -37,14 +45,6 @@
       "query": "\"parental substance use\" child welfare"
     },
     {
-      "title": "McLean County to open Family Treatment Court - WGLT",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdU5YWUg1MkVydGpxQnJfZ0lWbURBLVZaLWZpNmZOa3N0eU9aWkNzcnZXOHljREpHWThnQ0hFSnFEQ3VRQm9EVTB5NmdPU3JZdUc2NmNxS3g5TS05allGOHBnV1E2MmxCZ1ZJV0VucFNnU0IxYTBWa2k5ekRQWkd5OGt4Mi1EMGV5WFMyUl9qdzI?oc=5",
-      "source": "WGLT",
-      "published": "Wed, 14 Feb 2024 08:00:00 GMT",
-      "summary": "McLean County to open Family Treatment Court  WGLT",
-      "query": "\"family drug court\" OR \"family treatment court\""
-    },
-    {
       "title": "Olivia Munn gives husband John Mulaney random drug tests - www.wtyefm.com",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGs1eUxRM0hZV0lxSlR3RWZ3TGgxY2ZfdFVLbnZ2NWpzRVFDZDByaFd3bEJMWUlMbS1JWjVVWEotNV9LR0NpQVd2NlFJbTI2MjJDRWg4TW1BdUxWVE1xSzlPTVIzcGhjbThEb0xEdk9hOVVPOWJ1UThZajRjeU5HS2N1MHBfZjB0c1l6Q3BPYldhemdOUUE?oc=5",
       "source": "www.wtyefm.com",
@@ -59,6 +59,14 @@
       "published": "Wed, 04 Nov 2026 16:08:31 GMT",
       "summary": "New program aims to give ‘hope’ to addiction recovering parents  Local 3 News",
       "query": "\"co-parenting\" addiction recovery"
+    },
+    {
+      "title": "Family Law Reform Reaches House: What Changes for Parents and Children - POLITIS - To the point",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYThmNktkOTZrRFRta0VjQ1dnTFdSM2tRYXNxNnpfbHVyYzhKOVBjS2cyNm5ZVDVVbVJaUElHdUZCU3h3TXIxMHNuSWVtMDhrYlcwaDk1SloweHN5V1ZCN29xNmVpRFFfYVJGZi1TVHQ1Y0kxNE9UWFF2czZ5Y214RlVfMkNIOHdtQzZDM3pQNm52QTFTNGl2a3NIVEFBa0RjZ0lqQmtqQ21Id0NIank4YXVRWDZmR215?oc=5",
+      "source": "POLITIS - To the point",
+      "published": "Wed, 02 Sep 2026 07:00:00 GMT",
+      "summary": "Family Law Reform Reaches House: What Changes for Parents and Children  POLITIS - To the point",
+      "query": "\"family law reform\""
     },
     {
       "title": "Louisiana expands response to substance-exposed newborns - The Center Square",
@@ -91,14 +99,6 @@
       "published": "Tue, 30 Jun 2026 07:00:00 GMT",
       "summary": "Most Kentucky opioid settlement money is not being spent, new report shows  Kentucky Lantern",
       "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
-    },
-    {
-      "title": "Monaco plans civil union for same-sex couples under proposed family law reform - Riviera Radio",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcm1OMUlHX214dG15a1VYXzZwdDZvTmVZMVJ0eGE3XzdzSlVaQ3lNcUJ6SDAzbGNrRGRkUUVzV1Uwc3VUakMtaVVzOGpJZVJKb21BWjYtek8xbVdKcDU0NkFlTER3WURzVm1OdFExcjE5dS1LUGF5UXBMeUZZTXVJQ1pJakNLMjZWd2FTYVFKWEdzcmtxLXNFTW1RWEJDazg5SXY4N01SdnZEVDBKdzh5QTFYc2FONXpsOFByd2U2M0VpVkU?oc=5",
-      "source": "Riviera Radio",
-      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
-      "summary": "Monaco plans civil union for same-sex couples under proposed family law reform  Riviera Radio",
-      "query": "\"family law reform\""
     },
     {
       "title": "Georgia Child Welfare Director Testifies in School Shooting Case - The Imprint",
@@ -213,6 +213,14 @@
       "query": "\"family law reform\""
     },
     {
+      "title": "Shapiro Administration’s Substance Use Disorder Treatment Locator Tool - Commonwealth of Pennsylvania (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHVIRlRsWkZlVVRMM3ZaaTFIMERVTU53T0JXS2xQSUVFSjhXSWZPdzc4Zk40NFR1OWdMdlRQMF9EWExtNWhTSnN5VW42eTQxeHFBS29kLVBKa0FQcGV4Y0ZTbEFRdnY2cTR3REE2S0VjeDU1VXZxd282cHYxc1plSGhwTWUwYU5ua3Z0dlpBYXZXS2JJcURBRHc0bXBHcDJaZTlxTzVHaVdGUQ?oc=5",
+      "source": "Commonwealth of Pennsylvania (.gov)",
+      "published": "Thu, 30 Jul 2026 07:00:00 GMT",
+      "summary": "Shapiro Administration’s Substance Use Disorder Treatment Locator Tool  Commonwealth of Pennsylvania (.gov)",
+      "query": "\"substance use disorder\" treatment OR policy"
+    },
+    {
       "title": "Public Health Leaders Share Innovations in Opioid Settlement Fund Spending at Bloomberg Center Panel Discussion - Johns Hopkins Bloomberg School of Public Health",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxObjdvRE9Ed0hUQUlEeEwyeEdIWFlCYm8xZXp6V3hDZUlMM3FyV3ZqRWVQWkNSUGFMNm95ZmNtWDh1eC1LeWxqc3kzY3BFNVNNd1YzYWxGazEtaktYcDF1OVVQenE2UmtDbzZ5NWlXdVBoUjJGbWhTb3NfdGJmZVNiSjY5MzlTQmJBRFJaQmpyTFotMkRXeF9vVVF4TXNmSDFTWDNFdThELVM4QlQ4RnctMV9Va2xzQjZua011MGlJVTdSTFFzOER1cGRJeFJIT0xhQ1NoVmVmTTVLdjRRc1hZN0Q2UUJXVFRZSU5sdnVydXVqZVNHVV82dEJQTWZWTmV1d21LYWJmQTZNeXpDcC05NDlnYjF6TE1aRDE4?oc=5",
       "source": "Johns Hopkins Bloomberg School of Public Health",
@@ -235,6 +243,14 @@
       "published": "Thu, 26 Mar 2026 07:00:00 GMT",
       "summary": "Model legislation for audit requirements for opioid settlement fund recipients  Reason Foundation",
       "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
+    },
+    {
+      "title": "How Jennifer Garner Has Stood by Ben Affleck During His Struggles With Addiction - Entertainment Tonight",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbW0td1FWejRfbkhaMUcyaWdGWlpDd2NYY3p4SDdKMmFiZzdNNjFVRHdfUmczQXJCNDhHUFNaT1BWbXpYTHZOTVptbnRoVnV1d0daT0ZKWno4eW1VVzhZRXFiWThSNVVVTzJ1Z1NfR2hrb2UycXhTS1M3T2xDY0laMlpsNFltS042TTVmZHEyTTdnbUhMYVFQZFl0WkQ?oc=5",
+      "source": "Entertainment Tonight",
+      "published": "Thu, 23 Aug 2018 07:00:00 GMT",
+      "summary": "How Jennifer Garner Has Stood by Ben Affleck During His Struggles With Addiction  Entertainment Tonight",
+      "query": "\"co-parenting\" addiction recovery"
     },
     {
       "title": "ACLU, lawmakers petition to block CYFD strategy for drug-exposed babies - Searchlight New Mexico",
@@ -277,14 +293,6 @@
       "query": "\"parental substance use\" child welfare"
     },
     {
-      "title": "Shapiro Administration’s Substance Use Disorder 24/7 Helpline Connects More - Commonwealth of Pennsylvania (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNUdrX0xidF9xN1BCMzJnMkpPTGQyYUN6U1lzMlJVQTFYaWtvQmtucEZYMUtqOGtQZ2hqTjE5d2hzY21KT1hmaWdFQVVCN0dhTGprNDROREsyN3NweFpHZTFUbFBsTFV0VlEtT0I3ZTVJZFNkYUdFUHh6M0FoQnJ4a1l1U19rVTl3TTVjZ3dmcm12cTZucFQ2Q2ZQWFNuS0hFeTRnTHd1a2lYZw?oc=5",
-      "source": "Commonwealth of Pennsylvania (.gov)",
-      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "summary": "Shapiro Administration’s Substance Use Disorder 24/7 Helpline Connects More  Commonwealth of Pennsylvania (.gov)",
-      "query": "\"substance use disorder\" treatment OR policy"
-    },
-    {
       "title": "Journalists: New Data to Investigate the Consequences of Hospital Drug Testing at Childbirth - The Marshall Project",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNjZtSDhKTl9CMnRrS0F6NjZtUEJLQ2JPVWhkdjVnbWk0QmpsUE5SSU5pdnFBWTJQUW5XTC05TWVnT1hhcl9pcW9lMWt2ZmxzZVpGd1V4Ym5mWTlWU2Z2LVlHYVVtZmZXWEdBbkFyeEtwRTdWQS1CTkF6UW9BelFxcUx3UFlGVFUtaGNOS1kyTjlhWHpLZ0RtQnJ3?oc=5",
       "source": "The Marshall Project",
@@ -315,14 +323,6 @@
       "published": "Thu, 05 Mar 2020 08:00:00 GMT",
       "summary": "A decade into the opioid crisis, Colorado hospitals have changed the way they treat opioid-exposed babies. And it’s helping.  The Colorado Sun",
       "query": "\"child welfare\" \"substance exposed newborn\""
-    },
-    {
-      "title": "New strategy launched to better support women in custody in the wake of Astill Inquiry - NSW Government",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVlJwODExRWduc3JTM2R4NHBlSHV4ei1JcHpKSDJxVlhJSTFVY2xjUEtjT1JXMUlNanQ3XzhXbEZyQUt3U1VsdEdYTU1KOWxPOHdpQ1E0WDlfV2dQenBMQm05ckowa3p4enljOG9kNXpQczByeEhkbmNlTS1hQVgwQW96bDc5NGVWNW93Mw?oc=5",
-      "source": "NSW Government",
-      "published": "Thu, 04 Jun 2026 07:00:00 GMT",
-      "summary": "New strategy launched to better support women in custody in the wake of Astill Inquiry  NSW Government",
-      "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
     }
   ]
 }
