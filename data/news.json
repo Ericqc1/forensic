@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:03:52.788718+00:00",
+  "generated_at": "2026-12-08T22:55:12.687816+00:00",
   "label": "News",
   "count": 40,
   "errors": [],
@@ -51,6 +51,22 @@
       "published": "Wed, 13 Nov 2024 08:00:00 GMT",
       "summary": "Olivia Munn gives husband John Mulaney random drug tests  www.wtyefm.com",
       "query": "\"co-parenting\" addiction recovery"
+    },
+    {
+      "title": "Olivia Munn gives husband John Mulaney random drug tests - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV1J1SWRIWk5iN3VNcUdibGZET3dxTk5zVmFFNjVwZVBiVnd5a2VBZzRtU3lrMUh1eGp1dmd6eUpWeVdlY292RHdUd1Y3UDZTc0x5N1Y5VmV0cEdjazVIaGd6Snl2VG9ZZDh1UGFidzdXSVZnOG1wNnhsYnR1S0pYYW80RzJWakMtZHIwZkFoMGJRYUUwMzhVMWR30gGfAUFVX3lxTFBOc0k5MTFRVnZRcWU5SzZ1SUFVY0dxdC11U3RsZzhuUVV0QktkbDQyUXA3OWZPN2pMWE1rblJaZFVSSHJEMEN5c3YzeFVlVTExVVAxMHEwWWEwb0luaE5YUXZncnU2MXJ0bVVEeWoydTJtRkVfSGk3ZHpNVF9iRWVtTmdIS1lRUXpQNG0wdHh2M25QV0dhZjhVaGp6QjEtUQ?oc=5",
+      "source": "Fox News",
+      "published": "Wed, 13 Nov 2024 08:00:00 GMT",
+      "summary": "Olivia Munn gives husband John Mulaney random drug tests  Fox News",
+      "query": "\"co-parenting\" addiction recovery"
+    },
+    {
+      "title": "Japan advances imperial family law reform amid succession concerns - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHpuSTN3YzUwcWNxZm1YVWZOX1JEbHVGLUFzY0hEY1g5T0gtN2JlRndGZWhVM1dYMFhUcmFIZlhEQW1ZdnB2N1J2Vml0Sk11OF80aGtTeUMxcHMxXy1UU3dWOHYtN3hpSW9tRkE3UVBzYm5aRnFJVUI4MGl6WnEzTFNkMU5PalZMYk55d21aN1dGTUh2X1ZsTjdTN0J5RE01bnFsNlV2eE9JSzBOaXBFREdB?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "Wed, 10 Jun 2026 07:00:00 GMT",
+      "summary": "Japan advances imperial family law reform amid succession concerns  Anadolu Ajansı",
+      "query": "\"family law reform\""
     },
     {
       "title": "New program aims to give ‘hope’ to addiction recovering parents - Local 3 News",
@@ -141,12 +157,12 @@
       "query": "\"family drug court\" OR \"family treatment court\""
     },
     {
-      "title": "The Opioid Crisis: Federal Policy Approaches to Reduce Supply, Demand, and Harm - Congressional Budget Office (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CeFFrSkxzSHd2dzF0QXQ4MnEwdUhZSVdNRUNyb0JTeHA2cFRpSGhwNV9RaE5hSHR2bEhDelNOaEVpSHpVUEZiXzNIWHg3QQ?oc=5",
-      "source": "Congressional Budget Office (.gov)",
-      "published": "Tue, 13 Jan 2026 08:00:00 GMT",
-      "summary": "The Opioid Crisis: Federal Policy Approaches to Reduce Supply, Demand, and Harm  Congressional Budget Office (.gov)",
-      "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
+      "title": "Godfrey Man Faces Domestic Battery, Reporting Interference Charges In Jersey County - RiverBender.com",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1RzNkRzeE5reGlEM1JPRFFHUk1nZUt1WnhsczdPM0l3VkN2bzJNYkhtVTV1ZHVfb0xoM09nR0lRSmh5THhkYUxscUxDM3BRNTh0ODUxQUpuY2JpX3JhUHdXUFZabGtEMUJNZWVOU3h5S3dPM2tQVnZNOTFrRzE1Ynhzb1BRMG0yLTkwMmV6aC1qSTgwVlJRVW85LWM0S0JsX3duak9VRUM2RXhOTjhOV3VuZ1ZrZTBNWjJIRVh1U1pfT3pFWTk3MDRES1FjUQ?oc=5",
+      "source": "RiverBender.com",
+      "published": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "summary": "Godfrey Man Faces Domestic Battery, Reporting Interference Charges In Jersey County  RiverBender.com",
+      "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
     },
     {
       "title": "House seeks to drop reporting mandate for substance-exposed babies - The Boston Globe",
@@ -157,12 +173,60 @@
       "query": "\"child welfare\" \"substance exposed newborn\""
     },
     {
-      "title": "O’Dowd sets out plans to introduce a Jade’s Law to protect children - Department of Finance",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0xKb19qZ01VaDd2NFZrNEIwczJrUDQyY0NSUTh2Nm8xaDAwcEVVQzhUQ2xUWk4zS3Y3X1NIeGV4OTRRd0pCTGhrNEhRdDdOcWUxTG9wREFrRXNQQjEtSWcwdXNPQ1hjNFJxWkdqbWJ6UTVETjdHSGVtYldMR0ZyQi0wN2l0N3dEYzNRQlBXQTVJTDg3eFlIX0ViSlNMbGd5Z2tDNw?oc=5",
-      "source": "Department of Finance",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "summary": "O’Dowd sets out plans to introduce a Jade’s Law to protect children  Department of Finance",
-      "query": "\"family law reform\""
+      "title": "Walker Center's 'Light the Tree' fundraiser supports addiction treatment scholarships - KMVT",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWNHMWRYUDFWcmNaN1NCWFFKc2ZvSWN1b2plWk1DQWZNS3VQWXdya0l4ZjJzcFRoRUwzLWxsbk5tbmFKMmJwVUFtMllvMkFKU0JUSkVEUG1Yb3pCcUp4T1VVM28tZGwwdzNPMUZ2dXpYMVJJQkJKdWRCV01uaVpQNmxMUmNvWUs5MXNsa3hzU3RZZ0R4M3FjY3d6THFfS05KYVBhbjQ2SnZSaVd4czhJWU1JQWxfZmtBNW9r?oc=5",
+      "source": "KMVT",
+      "published": "Tue, 08 Dec 2026 22:29:04 GMT",
+      "summary": "Walker Center's 'Light the Tree' fundraiser supports addiction treatment scholarships  KMVT",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
+    },
+    {
+      "title": "Settlement would expand WA inmate access to opioid addiction medication - FOX 13 Seattle",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNTZ0QVJaTHJ4SWRtZzk1ZThSUkpJRjVQN25RLWxOZlc5c1N1bjhLTUVSeEJmUmpVZnF1TjdWU3NLTDlnN01kY1Z2Q09XLV9Cak1JV0V4ZmZNZE51MkZ2ZkExZXk0OHRCcFdwNGFiSHdlQ183ZVQ3LVB6cDVQWm50b1QxYVhkSlA2M0ZjeTIzS3dfbU42b1g3RzdOVUhHZ9IBowFBVV95cUxPRHk3UnBNRVp3U001M1VkMXlEZ2Qya285MlVVbmY5d01aUjltQWk2eUhOWmtycGZNbVJHS3k3YnFSRnVNdzJFTEJGcHhOVmxiMkpicFFvUDZYeTZtLXNCSkRVRFlyZFdyaVJQV2l2b2JBVHJQNlVkTWRraXgwZXMxcXlGYldWVjVab3R0RVU5SWlQVE5WYzRiZ3NXeF9vUjFYVjZJ?oc=5",
+      "source": "FOX 13 Seattle",
+      "published": "Tue, 08 Dec 2026 22:04:32 GMT",
+      "summary": "Settlement would expand WA inmate access to opioid addiction medication  FOX 13 Seattle",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
+    },
+    {
+      "title": "Miller, Tonko introduce bill to reduce barriers to addiction treatment - WV News",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS0NQbkNYUkF1TnUxeEVFMXlzMFN5VE5pb05SbkRLaDJORWQ4a1N1RS1ZM2g1dEpsNXl5MnpmVFRaRTFEdHk1QS1Md0lJVVFxbEp6eXBhbFZmWXk4RTZET09EdEFmcnBxSEp3VkFkbVc0MkhFQ2RtdVpCeHJSZ2VQYUdHb0dnM25BeFFIY0dFTkV6QTRISmlWamp4ZTFJZ3I1blNuR1RfUWRuU2cwNEpoVTk1TVQ4UGVtMjhDR1Z1QUZ1UUwyQXlmZm1wXzJWeVJQSVpIc1hra0pGNGt3eDBSdGpCRXJhTEJWQVE?oc=5",
+      "source": "WV News",
+      "published": "Tue, 08 Dec 2026 21:16:00 GMT",
+      "summary": "Miller, Tonko introduce bill to reduce barriers to addiction treatment  WV News",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
+    },
+    {
+      "title": "Incarcerated Wisconsinites describe the impact of opioid addiction treatment behind bars - Wisconsin Examiner",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV1FDMHk2d09Lbk8ybnkwb0lYZUhYbmlwbzdYY0kwUUNXQmRJamt3SndnY2dkYW52MWYxZlZxNnI0N1d2cGJhM3hzZ01RSThndXE3b3hLU1ZKQi1iZ2VWQzZTZFl4V0w2YnRZTjZQNmZPeHVfbW4xdEdkN1JaWjYwNTNTUXVSQWlZcEl2STc3LW9naGV2WE1WOHA4V0dJMG5fc3JqMmFxbHUzcDB2VzhmNmFCN1NFTWtkRlpWLU4tTVlWV213QjhiLXh3?oc=5",
+      "source": "Wisconsin Examiner",
+      "published": "Tue, 08 Dec 2026 18:47:01 GMT",
+      "summary": "Incarcerated Wisconsinites describe the impact of opioid addiction treatment behind bars  Wisconsin Examiner",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
+    },
+    {
+      "title": "Ulster County gets nearly $1 million to treat incarcerated parents with substance use disorders - Times Union",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHJlNTl6UnFqZmpBRUloYnNkRmNLa0YtdnI0VUhLNktJSlRCeW0xcW1yYnlrRWdwUU1YdjJ1M1hyZm5jaElYamRwQ3hqUlJ2WllUaktSUGwzbEFZNUdwQWl2b3ZTRjhPV19iendfRkp4WTctVHhXWXYwSUNPM0xrMGRhOGFWUHpVUzNTUVJHSXk0NWJUZlVhdG1rZTY3NDNGeDl6dDVrSVBhdDVGWklrdjB3dllIUQ?oc=5",
+      "source": "Times Union",
+      "published": "Tue, 08 Dec 2026 17:32:57 GMT",
+      "summary": "Ulster County gets nearly $1 million to treat incarcerated parents with substance use disorders  Times Union",
+      "query": "\"substance use disorder\" treatment OR policy"
+    },
+    {
+      "title": "Open Online Curriculum in Substance Use Disorder Treatment - Medscape",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODFFNHVFR3VydW0yM29uaUVzRzV1NTZLU3FXZUR0bU9PRzA0Y0RMZ0lpQWJjeXZHQ0tfY3g2aWw3N09sRldvSG16dWdBN3hQMkZ4dWtlVDNhTFY4RzlCd3Vxa0tIMmFKbExlVUExM3pqc1l2TjI0M2xBU2RZWEliM0lJa19EekY3LUxIdjhmSE02WlRHZ3JVaTUtWHVWSVhicVl3VkFLWFRYM1c4?oc=5",
+      "source": "Medscape",
+      "published": "Tue, 08 Dec 2026 15:13:57 GMT",
+      "summary": "Open Online Curriculum in Substance Use Disorder Treatment  Medscape",
+      "query": "\"substance use disorder\" treatment OR policy"
+    },
+    {
+      "title": "Washington agrees to expand opioid addiction treatment in state prisons by 2031 - Elkhorn Media Group",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdklhcFB1Tms2TFlsY2Jpem8ybFF6amZUTDN5N1E1aURWRFFDeDFYaEJDNDlzZUFLZnM4d09CUy1DdGhReHBpTlJ6OHJxOUFTdXhqZjZFbVQ0ZTBmLWtGT2h5Z1ZXQmVRYTk1YWxrZjVoZHVVMGxzUmtLZkNmZFVCcC0tVElFazFxYjczSm5yb0RYWjVrcHlza3Z1UnM3Z2RJbU1lWXhBTm5WdjdLRTJ3?oc=5",
+      "source": "Elkhorn Media Group",
+      "published": "Tue, 08 Dec 2026 14:14:52 GMT",
+      "summary": "Washington agrees to expand opioid addiction treatment in state prisons by 2031  Elkhorn Media Group",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
     },
     {
       "title": "The Most Powerful Force for Family Court Reform Might Be Law School - insightintoacademia.com",
@@ -205,36 +269,12 @@
       "query": "\"family law reform\""
     },
     {
-      "title": "Public Health Leaders Share Innovations in Opioid Settlement Fund Spending at Bloomberg Center Panel Discussion - Johns Hopkins Bloomberg School of Public Health",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxObjdvRE9Ed0hUQUlEeEwyeEdIWFlCYm8xZXp6V3hDZUlMM3FyV3ZqRWVQWkNSUGFMNm95ZmNtWDh1eC1LeWxqc3kzY3BFNVNNd1YzYWxGazEtaktYcDF1OVVQenE2UmtDbzZ5NWlXdVBoUjJGbWhTb3NfdGJmZVNiSjY5MzlTQmJBRFJaQmpyTFotMkRXeF9vVVF4TXNmSDFTWDNFdThELVM4QlQ4RnctMV9Va2xzQjZua011MGlJVTdSTFFzOER1cGRJeFJIT0xhQ1NoVmVmTTVLdjRRc1hZN0Q2UUJXVFRZSU5sdnVydXVqZVNHVV82dEJQTWZWTmV1d21LYWJmQTZNeXpDcC05NDlnYjF6TE1aRDE4?oc=5",
-      "source": "Johns Hopkins Bloomberg School of Public Health",
-      "published": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "summary": "Public Health Leaders Share Innovations in Opioid Settlement Fund Spending at Bloomberg Center Panel Discussion  Johns Hopkins Bloomberg School of Public Health",
-      "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
-    },
-    {
       "title": "A state gave sheriffs 20% of its opioid settlement cash. We followed the money - STAT",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTnRuNF9PMWd0MUZLMTZza1gtamJ4VUhLM1NwWTlLX2p4ZzF3ZFJad1hDYkVBTElwNGgteUZ3VTZDWi02RFZiZ1VqUEpGLWQtc3pfQTg4N2hnaWdXTTRFSmRIQXBUVXIzWmtmR3lrS0N1eDg5V3RZTGNScDhQN3BiV2NzdVozRENfcWJjRDFOMTdkQXR0VkowM3JzaVd3ZmlxUU1Fa0dnUS1wajc3eGJDYVJXVFh5Qkpw?oc=5",
       "source": "STAT",
       "published": "Thu, 27 Aug 2026 07:00:00 GMT",
       "summary": "A state gave sheriffs 20% of its opioid settlement cash. We followed the money  STAT",
       "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
-    },
-    {
-      "title": "Model legislation for audit requirements for opioid settlement fund recipients - Reason Foundation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYTVVMXZTNkFYQ1dXbTJaMlI4alNrTTZEUzhaMUttc2VKTy0tTHZCOWlKMll0Y2pKUDdpSGFOOXUwZlh4cnBSb01mNTRXNnpUdFM2YzlDekhtVTRfSlE0cks5X2NNVFBpcFFmcUJXTGRmMlhXUEZJaDhXLUozM1lYWUMwMk1zOXduZTNkODQzOW0tRFdvWEFKOV9HamR3SFlMSlZxTkgwaXRFR09saFE?oc=5",
-      "source": "Reason Foundation",
-      "published": "Thu, 26 Mar 2026 07:00:00 GMT",
-      "summary": "Model legislation for audit requirements for opioid settlement fund recipients  Reason Foundation",
-      "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
-    },
-    {
-      "title": "How Jennifer Garner Has Stood by Ben Affleck During His Struggles With Addiction - Entertainment Tonight",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbW0td1FWejRfbkhaMUcyaWdGWlpDd2NYY3p4SDdKMmFiZzdNNjFVRHdfUmczQXJCNDhHUFNaT1BWbXpYTHZOTVptbnRoVnV1d0daT0ZKWno4eW1VVzhZRXFiWThSNVVVTzJ1Z1NfR2hrb2UycXhTS1M3T2xDY0laMlpsNFltS042TTVmZHEyTTdnbUhMYVFQZFl0WkQ?oc=5",
-      "source": "Entertainment Tonight",
-      "published": "Thu, 23 Aug 2018 07:00:00 GMT",
-      "summary": "How Jennifer Garner Has Stood by Ben Affleck During His Struggles With Addiction  Entertainment Tonight",
-      "query": "\"co-parenting\" addiction recovery"
     },
     {
       "title": "ACLU, lawmakers petition to block CYFD strategy for drug-exposed babies - Searchlight New Mexico",
@@ -253,14 +293,6 @@
       "query": "\"co-parenting\" addiction recovery"
     },
     {
-      "title": "Consultation responses make ‘compelling’ case for cohabitation reform - Today's Family Lawyer",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUE5jSEtNUThPUV9UMk9rc18tclhVRmZ2cTBwOE8zb0k5RXZkMEVmazc2TTFLTXVXWXRQd0d6UU40aTNlMUVwSGYtaU5RUkhpejNZVENMWDNyYVB6Q2JlZjFzQVZrUFBoTEF2U2tLNEprOEh0U3FxQkp3RnVSQnRSMWVaeEowejM5V1Qxd1A5a2xVT01lY2MzS0VDdDVkTExZZnZF?oc=5",
-      "source": "Today's Family Lawyer",
-      "published": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "summary": "Consultation responses make ‘compelling’ case for cohabitation reform  Today's Family Lawyer",
-      "query": "\"family law reform\""
-    },
-    {
       "title": "Beyond the Clearinghouse: Why Child Welfare Must Advocate for Substance Use Treatment - The Imprint",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMFQyZ0tzdUNUMTFwZk5IUTJ6bWdaZXNuc0F2NmJSdTJlekF1UUJjX202cFVEVHNWU2pZRG9GTjJOcjhRM05DdWttVEJZY1EzYTMwQmVkbWV0d05ydDlObHZWSFVZOERaeUNYcHlqeE9XZ1FVYXlPUkQxc3ZhYmR4X3I1WEwwZ0dXcE5ZczloRHlTT0dOc1A2ZWp0MEkyX04wVjBNcTFOS1pFWFBrNTRYSEVzZ1Z6bzJ3NDFmUTVvbDk?oc=5",
       "source": "The Imprint",
@@ -269,60 +301,28 @@
       "query": "\"parental substance use\" child welfare"
     },
     {
+      "title": "From opioid settlement transparency to banking deserts, think tank founder talks policy issues in N.M. - Santa Fe New Mexican",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOLWZmdXFsdjkxZG9TVGs1ejFrU0VZY0ZNcm54Qk1XRTl6QXV2YzRGdGdVdUFTLXpGeTI5LWdCRzVtZWV2QmdHWGYxY0VmQXZWS3NCa2RjeVVUd01uQ25VQU01eHZXa0NiY1Y1Q1pIbWRYdEljQldRR2cyOUFvOFY4TjR3X1RRc2hxUEVQZFpsTlNaLUNud0lIWnV2M0hGRWQyeHNicndpb2NmLW81YkZ4R0R4b0ZDUEQwVl82c0tBWkY4UVlZWFdVTENCRUE0Vk1TcHUwaXk5clY0SlAxcU9LdmtzdS1CZHRiQ2c3RVdoSy1PQjEzWjN4YzRYejJhVm45YlliUmt1a3lrMVpUWGpwRFQ2UmFTRmNxYklrd2tTN185cUxFMUE?oc=5",
+      "source": "Santa Fe New Mexican",
+      "published": "Thu, 13 Aug 2026 07:00:00 GMT",
+      "summary": "From opioid settlement transparency to banking deserts, think tank founder talks policy issues in N.M.  Santa Fe New Mexican",
+      "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
+    },
+    {
+      "title": "African Rights Advocates Coordinate Response to Family Law Backlash - Inter Press Service",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmtmaDBsY2pzbG5yaUNmaGZzRE9tVGV6TFh4UTBteWUxZjU0amdKdWpweFJpNTQ2ZnNURE1nOXo5ZkFDa0Vkb0dLZGs2UzZqd0Z4NVdSNmNrSjR0Njl5RkNRLU9LZmFUc1lFS2pOdjBkZmNxMm11bXRnSGJfbjBTVXVzQnhBN2c3OUo2amZpWHRkX2VLZlVrODBKUTdLRmJNSkE?oc=5",
+      "source": "Inter Press Service",
+      "published": "Thu, 13 Aug 2026 07:00:00 GMT",
+      "summary": "African Rights Advocates Coordinate Response to Family Law Backlash  Inter Press Service",
+      "query": "\"family law reform\""
+    },
+    {
       "title": "Journalists: New Data to Investigate the Consequences of Hospital Drug Testing at Childbirth - The Marshall Project",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNjZtSDhKTl9CMnRrS0F6NjZtUEJLQ2JPVWhkdjVnbWk0QmpsUE5SSU5pdnFBWTJQUW5XTC05TWVnT1hhcl9pcW9lMWt2ZmxzZVpGd1V4Ym5mWTlWU2Z2LVlHYVVtZmZXWEdBbkFyeEtwRTdWQS1CTkF6UW9BelFxcUx3UFlGVFUtaGNOS1kyTjlhWHpLZ0RtQnJ3?oc=5",
       "source": "The Marshall Project",
       "published": "Thu, 12 Feb 2026 08:00:00 GMT",
       "summary": "Journalists: New Data to Investigate the Consequences of Hospital Drug Testing at Childbirth  The Marshall Project",
       "query": "\"child welfare\" \"substance exposed newborn\""
-    },
-    {
-      "title": "Available, But Not Suitable: Testing Pathways After Japan’s Family Law Reforms - Australian Institute of International Affairs",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRlp3RG5xcWNiT3R6ejRMLWNTU3l6QW83WlRjNVNMQjhaQ3ExYzJkVGRHeWE1UzJkdGpmeWhaYU9HS0psNC1MMFljTXlIdkV3eUdLZGlUZHJoREt4ZDhSRW1hSW1xdTluY0R2NzJ4WFFGbFhMY1dpam5WR1M0ZGsyQm4tSlBHaFpEaHNnZEYxM29Pa1dBWEJsZk5xd0xJbExoSlpDN1JHVzI3NEg1TjhjVEZzbjYzeHItZkt0UmpidWl5c05GNG9NdHVtQ0p4Q2M?oc=5",
-      "source": "Australian Institute of International Affairs",
-      "published": "Thu, 09 Jul 2026 07:00:00 GMT",
-      "summary": "Available, But Not Suitable: Testing Pathways After Japan’s Family Law Reforms  Australian Institute of International Affairs",
-      "query": "\"family law reform\""
-    },
-    {
-      "title": "Albertsons must pay $900M for role in WA opioid crisis, judge rules - Washington State Standard",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaU5JUThsc25DcFpNc2tPUTZGN3JjX09KZ1BLSEFZUmF1bXg1ZE9MOUItOXNKU1pRU0tqRWJTRHZXTXZvVm9PcEQ5MGQ3YUhZRnZVWGJYMVk4MmtJWnFxaW01bEpGNDhQTGpsdUdXOTJjbXZNdHc2Y0N6elJSYnhlNEpVMmVxUWVfVE93ZmVwR3M5Y2gxRkg0YTIwQTFUNmhDalJ2NlY2cFU3Y21weVJrRzZuaw?oc=5",
-      "source": "Washington State Standard",
-      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-      "summary": "Albertsons must pay $900M for role in WA opioid crisis, judge rules  Washington State Standard",
-      "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
-    },
-    {
-      "title": "A decade into the opioid crisis, Colorado hospitals have changed the way they treat opioid-exposed babies. And it’s helping. - The Colorado Sun",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TVjlRVF8wQlFmYkpnd29HSk83WFJQYVFZdEx2N1Z1el9uWG9Ba01ER3o3Mng4b0xBTVc2b0tyZWdJeG5iRmhZNzhiVFpXbE9icUFOaWRiR0RvN0F0bnZUTDdTU3NucHVfbDVrbzVWYw?oc=5",
-      "source": "The Colorado Sun",
-      "published": "Thu, 05 Mar 2020 08:00:00 GMT",
-      "summary": "A decade into the opioid crisis, Colorado hospitals have changed the way they treat opioid-exposed babies. And it’s helping.  The Colorado Sun",
-      "query": "\"child welfare\" \"substance exposed newborn\""
-    },
-    {
-      "title": "New strategy launched to better support women in custody in the wake of Astill Inquiry - NSW Government",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVlJwODExRWduc3JTM2R4NHBlSHV4ei1JcHpKSDJxVlhJSTFVY2xjUEtjT1JXMUlNanQ3XzhXbEZyQUt3U1VsdEdYTU1KOWxPOHdpQ1E0WDlfV2dQenBMQm05ckowa3p4enljOG9kNXpQczByeEhkbmNlTS1hQVgwQW96bDc5NGVWNW93Mw?oc=5",
-      "source": "NSW Government",
-      "published": "Thu, 04 Jun 2026 07:00:00 GMT",
-      "summary": "New strategy launched to better support women in custody in the wake of Astill Inquiry  NSW Government",
-      "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
-    },
-    {
-      "title": "Tonko, Miller Introduce No Red Tape for Addiction Treatment Act - Congressman Paul Tonko (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jMTRNdUdmaVpCenBDaWpxN1c5UVNCRWFBRm9MUW1RU2FlcWZFaUEzcF8tS1FLTHJwN3ZkcWp2OGpoamlRaTR3N0NMV0xhQlB3Qm5pM01mV2F4SU9xOU1kWFlESFZQNUJVWWZCOEl0U1NXUQ?oc=5",
-      "source": "Congressman Paul Tonko (.gov)",
-      "published": "Thu, 03 Dec 2026 16:29:58 GMT",
-      "summary": "Tonko, Miller Introduce No Red Tape for Addiction Treatment Act  Congressman Paul Tonko (.gov)",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
-    },
-    {
-      "title": "Join free screening of addiction treatment documentary Shuffle on Aug. 21 - | Office of the Insurance Commissioner (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkhsdmdXZ0c2RXpSMVRLMlhqQnRiVmR4bzUxOWxvS2xnMWRjR19XekZ6QXZ2cnl5cUZvSi1DUjVaUjNQSmtkTUtVX0RjMGl3QTAyMjJWbXRIREFzeS1QMklXM005Ml9lQUlOOFRQUUxEQ2xmMmh0WExRc1BNSGUyRDRWOFZKai0yalBoYllnWjlWclZGYzJBRGZDQmRETk9sSXRxcXZiTTdKbEE3Z3BxZmZsMXk?oc=5",
-      "source": "| Office of the Insurance Commissioner (.gov)",
-      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "summary": "Join free screening of addiction treatment documentary Shuffle on Aug. 21  | Office of the Insurance Commissioner (.gov)",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
     }
   ]
 }
