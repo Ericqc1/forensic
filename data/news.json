@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:45:13.981956+00:00",
+  "generated_at": "2026-12-08T01:03:52.788718+00:00",
   "label": "News",
   "count": 40,
   "errors": [],
@@ -21,14 +21,6 @@
       "query": "\"child welfare\" \"substance exposed newborn\""
     },
     {
-      "title": "Kansas launching foster care Family Treatment Court court - thebeaconnews.org",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1VoamlXZi1Gb255b2U0bVJ6RXZzbGdfQW9ZR1RYU1QyVmlHeHpkSDhIc0xWTl9PSkZqSE44dS1EdGRzVFdpSm9RWnlIUXdxblpFdkwwZWhuWGk4bFVVLWRleHUxTnR6UVdQMXc3ZEhkTF8zRUNwMWhJMUlHN3hOUTVXN3N4S3pvSFA5QnktVTg?oc=5",
-      "source": "thebeaconnews.org",
-      "published": "Wed, 21 Feb 2024 08:00:00 GMT",
-      "summary": "Kansas launching foster care Family Treatment Court court  thebeaconnews.org",
-      "query": "\"family drug court\" OR \"family treatment court\""
-    },
-    {
       "title": "ACLU, New Mexico lawmakers petition state Supreme Court to block infant-removal policy - Source New Mexico",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2IwenlQeTYzTVFsQnRTMHF2Qnhuc1Fadkw4d0VxazkxR2QyUFc0dk5iYk9XcVVDODNzRzliMi1zSlhYMXlxZVRHOHpVZmMwNHpNRURGNDlaZ0htT2xZbkJqQU9sSlVxUzhRTGV4TEUyc1RTelRHZlc5ajJKSWhSbzItQ2JxSW44Y3pCdE1zWG1KNFdCcU5QTEJXNWFDZEJFZHBab0Q3YUVjV2s1OGwtVUNYMVJEM1p3Y2c?oc=5",
       "source": "Source New Mexico",
@@ -43,6 +35,14 @@
       "published": "Wed, 18 Feb 2026 08:00:00 GMT",
       "summary": "National Study Highlights How State Policies and Child Welfare Reforms Shape Maternal Health and Substance Use Outcomes  Johns Hopkins Bloomberg School of Public Health",
       "query": "\"parental substance use\" child welfare"
+    },
+    {
+      "title": "Family law reform for cohabiting couples – could the wait be over? - www.stewartslaw.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0lpUU1EU0tqemNsckdQSUxFc2ozZGNkVWpiS05FZnFBTTJGMDM2bzlRRTFTSDlkUEItWGdxcnJjOFcxTTItMkt5aXpwN2hVb2RuODluTWxGOXZkV3RHZ2VXQU1MWXhHMkZlYXJ1cWRuam1ZM01VOW5ONGllamdYbW5OZlZmWkcyVHhsblFjSmxIVGtMdWxqWkt0cWJ4UQ?oc=5",
+      "source": "www.stewartslaw.com",
+      "published": "Wed, 17 Jun 2026 11:55:33 GMT",
+      "summary": "Family law reform for cohabiting couples – could the wait be over?  www.stewartslaw.com",
+      "query": "\"family law reform\""
     },
     {
       "title": "Olivia Munn gives husband John Mulaney random drug tests - www.wtyefm.com",
@@ -61,28 +61,12 @@
       "query": "\"co-parenting\" addiction recovery"
     },
     {
-      "title": "Family Law Reform Reaches House: What Changes for Parents and Children - POLITIS - To the point",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYThmNktkOTZrRFRta0VjQ1dnTFdSM2tRYXNxNnpfbHVyYzhKOVBjS2cyNm5ZVDVVbVJaUElHdUZCU3h3TXIxMHNuSWVtMDhrYlcwaDk1SloweHN5V1ZCN29xNmVpRFFfYVJGZi1TVHQ1Y0kxNE9UWFF2czZ5Y214RlVfMkNIOHdtQzZDM3pQNm52QTFTNGl2a3NIVEFBa0RjZ0lqQmtqQ21Id0NIank4YXVRWDZmR215?oc=5",
-      "source": "POLITIS - To the point",
-      "published": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "summary": "Family Law Reform Reaches House: What Changes for Parents and Children  POLITIS - To the point",
-      "query": "\"family law reform\""
-    },
-    {
       "title": "Louisiana expands response to substance-exposed newborns - The Center Square",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1RvMW5VTm40M1c3RzNyNDhmaHNzQXYxLUJRWFI3N0tNZEFlMm9CR0pBa3dKM2tCdWw5Q1RnS242VmdETGsxRm1PMk8wbXYtSWZUYk9JZVhIRXJFSG5BSmlKdmI3Y3dMRXY4NXRidUxjUE8wc1hmRFpYTGJDdnZzSktZWFQ0QXh5dnNhaU5oVjRRdTFRNXfSAZsBQVVfeXFMTzBjSWdCX3FHLTBXbXRyUnZoMUFxN0lJb0QwWjlXSTNsMVZEdVFLcGJRc2RzWHQzQTRHTW8zVVY0bnc0M1dUQWdyRV9KcDhRbXRueWFhZ05oeVE5cWxLYXVVS3NaS194cWJLZkxjUFBsRDZ3eTdvQkl5aFRTOTBnYVU0MXg1SDhiWXhid0l1SGNOUlVWNTdEQVd1UUE?oc=5",
       "source": "The Center Square",
       "published": "Wed, 02 Sep 2026 07:00:00 GMT",
       "summary": "Louisiana expands response to substance-exposed newborns  The Center Square",
       "query": "\"child welfare\" \"substance exposed newborn\""
-    },
-    {
-      "title": "Join free screening of addiction treatment documentary Shuffle on Aug. 21 - | Office of the Insurance Commissioner (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkhsdmdXZ0c2RXpSMVRLMlhqQnRiVmR4bzUxOWxvS2xnMWRjR19XekZ6QXZ2cnl5cUZvSi1DUjVaUjNQSmtkTUtVX0RjMGl3QTAyMjJWbXRIREFzeS1QMklXM005Ml9lQUlOOFRQUUxEQ2xmMmh0WExRc1BNSGUyRDRWOFZKai0yalBoYllnWjlWclZGYzJBRGZDQmRETk9sSXRxcXZiTTdKbEE3Z3BxZmZsMXk?oc=5",
-      "source": "| Office of the Insurance Commissioner (.gov)",
-      "published": "Wed, 02 Dec 2026 12:00:00 GMT",
-      "summary": "Join free screening of addiction treatment documentary Shuffle on Aug. 21  | Office of the Insurance Commissioner (.gov)",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
     },
     {
       "title": "Discriminatory family laws undermine women's rights and post-conflict recovery in the Middle East and North Africa [EN/AR] - ReliefWeb",
@@ -115,6 +99,14 @@
       "published": "Tue, 27 Jan 2026 08:00:00 GMT",
       "summary": "Pennsylvania Superior Court upholds termination of Blair County mother’s custody rights  Altoona Mirror",
       "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
+    },
+    {
+      "title": "Prenatal Substance Use Laws Inadvertently Endanger Healthy Families: A Review of Laws Affecting Pregnant Women in Recovery and Their Children - R Street Institute",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPa196VUUzMm9qYldzMWQ3WnRSU0Jsb2dheFF4RUhMWmZwWHktVV90VDlnNFpiYzRzNUpra0ZJODliUGltR1lPZ1RSQVlPY2RzUEt1M1pGdF9DcXF6VkpidnpEblQ3LXlCUG9NRVZ0ZXpSLVgwbTdabXM1VFhtTHRLYlNMQW9oLUlDYVlCUjZaakx0NXRJN0FXYVMxNWM1V0NTQm9KZzlsUHRsSWoteWlBVVBzLWlPc05WUEJkLUlCVEFFTEpTTkZIWTlqVnhrenNpTW5OSHVHLTVScHowYWF5cmZnOU11UEVLeVQ5T01VWWR5U3VhcUNMLVVBRGV1S19Dc3pFNQ?oc=5",
+      "source": "R Street Institute",
+      "published": "Tue, 20 May 2025 07:00:00 GMT",
+      "summary": "Prenatal Substance Use Laws Inadvertently Endanger Healthy Families: A Review of Laws Affecting Pregnant Women in Recovery and Their Children  R Street Institute",
+      "query": "\"parental substance use\" child welfare"
     },
     {
       "title": "BAMC named Center of Excellence for Substance Use Disorder Residential Treatment Program - Joint Base San Antonio (.mil)",
@@ -213,14 +205,6 @@
       "query": "\"family law reform\""
     },
     {
-      "title": "Shapiro Administration’s Substance Use Disorder Treatment Locator Tool - Commonwealth of Pennsylvania (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHVIRlRsWkZlVVRMM3ZaaTFIMERVTU53T0JXS2xQSUVFSjhXSWZPdzc4Zk40NFR1OWdMdlRQMF9EWExtNWhTSnN5VW42eTQxeHFBS29kLVBKa0FQcGV4Y0ZTbEFRdnY2cTR3REE2S0VjeDU1VXZxd282cHYxc1plSGhwTWUwYU5ua3Z0dlpBYXZXS2JJcURBRHc0bXBHcDJaZTlxTzVHaVdGUQ?oc=5",
-      "source": "Commonwealth of Pennsylvania (.gov)",
-      "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-      "summary": "Shapiro Administration’s Substance Use Disorder Treatment Locator Tool  Commonwealth of Pennsylvania (.gov)",
-      "query": "\"substance use disorder\" treatment OR policy"
-    },
-    {
       "title": "Public Health Leaders Share Innovations in Opioid Settlement Fund Spending at Bloomberg Center Panel Discussion - Johns Hopkins Bloomberg School of Public Health",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxObjdvRE9Ed0hUQUlEeEwyeEdIWFlCYm8xZXp6V3hDZUlMM3FyV3ZqRWVQWkNSUGFMNm95ZmNtWDh1eC1LeWxqc3kzY3BFNVNNd1YzYWxGazEtaktYcDF1OVVQenE2UmtDbzZ5NWlXdVBoUjJGbWhTb3NfdGJmZVNiSjY5MzlTQmJBRFJaQmpyTFotMkRXeF9vVVF4TXNmSDFTWDNFdThELVM4QlQ4RnctMV9Va2xzQjZua011MGlJVTdSTFFzOER1cGRJeFJIT0xhQ1NoVmVmTTVLdjRRc1hZN0Q2UUJXVFRZSU5sdnVydXVqZVNHVV82dEJQTWZWTmV1d21LYWJmQTZNeXpDcC05NDlnYjF6TE1aRDE4?oc=5",
       "source": "Johns Hopkins Bloomberg School of Public Health",
@@ -277,14 +261,6 @@
       "query": "\"family law reform\""
     },
     {
-      "title": "WVU Medicine receives more than $9.3 million to advance addiction treatment, research - WVU Medicine",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHVxY1FCdXZjeFc4TUFBVURzRWRVSkpRUkIxXzZiT0dOSjhJQ3RXcmM2WEExSWdVOUpCMC15Y1hBMV9kUElVcFFIRllfTmR1alJnN0ZydHN0dTl4WkJnVHRpUk9UcjJqc1NCRXVtZGdidzZRQWVJei0tM3REUnd3Q1ExYUFHR3NTN3ZyQzRPR25ra3J6Z1l1WEFGMlZBMzgyb0Q2SFM5djBJUk56dXJmVHM1WUJCb2JnTTVIRnluZEJzdjhsZzhYQXFjNDNrajVUTktMZmJnM1FIcDZuaXc?oc=5",
-      "source": "WVU Medicine",
-      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "summary": "WVU Medicine receives more than $9.3 million to advance addiction treatment, research  WVU Medicine",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
-    },
-    {
       "title": "Beyond the Clearinghouse: Why Child Welfare Must Advocate for Substance Use Treatment - The Imprint",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMFQyZ0tzdUNUMTFwZk5IUTJ6bWdaZXNuc0F2NmJSdTJlekF1UUJjX202cFVEVHNWU2pZRG9GTjJOcjhRM05DdWttVEJZY1EzYTMwQmVkbWV0d05ydDlObHZWSFVZOERaeUNYcHlqeE9XZ1FVYXlPUkQxc3ZhYmR4X3I1WEwwZ0dXcE5ZczloRHlTT0dOc1A2ZWp0MEkyX04wVjBNcTFOS1pFWFBrNTRYSEVzZ1Z6bzJ3NDFmUTVvbDk?oc=5",
       "source": "The Imprint",
@@ -323,6 +299,30 @@
       "published": "Thu, 05 Mar 2020 08:00:00 GMT",
       "summary": "A decade into the opioid crisis, Colorado hospitals have changed the way they treat opioid-exposed babies. And it’s helping.  The Colorado Sun",
       "query": "\"child welfare\" \"substance exposed newborn\""
+    },
+    {
+      "title": "New strategy launched to better support women in custody in the wake of Astill Inquiry - NSW Government",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVlJwODExRWduc3JTM2R4NHBlSHV4ei1JcHpKSDJxVlhJSTFVY2xjUEtjT1JXMUlNanQ3XzhXbEZyQUt3U1VsdEdYTU1KOWxPOHdpQ1E0WDlfV2dQenBMQm05ckowa3p4enljOG9kNXpQczByeEhkbmNlTS1hQVgwQW96bDc5NGVWNW93Mw?oc=5",
+      "source": "NSW Government",
+      "published": "Thu, 04 Jun 2026 07:00:00 GMT",
+      "summary": "New strategy launched to better support women in custody in the wake of Astill Inquiry  NSW Government",
+      "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
+    },
+    {
+      "title": "Tonko, Miller Introduce No Red Tape for Addiction Treatment Act - Congressman Paul Tonko (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jMTRNdUdmaVpCenBDaWpxN1c5UVNCRWFBRm9MUW1RU2FlcWZFaUEzcF8tS1FLTHJwN3ZkcWp2OGpoamlRaTR3N0NMV0xhQlB3Qm5pM01mV2F4SU9xOU1kWFlESFZQNUJVWWZCOEl0U1NXUQ?oc=5",
+      "source": "Congressman Paul Tonko (.gov)",
+      "published": "Thu, 03 Dec 2026 16:29:58 GMT",
+      "summary": "Tonko, Miller Introduce No Red Tape for Addiction Treatment Act  Congressman Paul Tonko (.gov)",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
+    },
+    {
+      "title": "Join free screening of addiction treatment documentary Shuffle on Aug. 21 - | Office of the Insurance Commissioner (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkhsdmdXZ0c2RXpSMVRLMlhqQnRiVmR4bzUxOWxvS2xnMWRjR19XekZ6QXZ2cnl5cUZvSi1DUjVaUjNQSmtkTUtVX0RjMGl3QTAyMjJWbXRIREFzeS1QMklXM005Ml9lQUlOOFRQUUxEQ2xmMmh0WExRc1BNSGUyRDRWOFZKai0yalBoYllnWjlWclZGYzJBRGZDQmRETk9sSXRxcXZiTTdKbEE3Z3BxZmZsMXk?oc=5",
+      "source": "| Office of the Insurance Commissioner (.gov)",
+      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "summary": "Join free screening of addiction treatment documentary Shuffle on Aug. 21  | Office of the Insurance Commissioner (.gov)",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
     }
   ]
 }
