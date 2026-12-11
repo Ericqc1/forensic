@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:06:48.519036+00:00",
+  "generated_at": "2026-12-11T05:06:25.101723+00:00",
   "label": "Peer-Reviewed Research",
   "count": 40,
   "errors": [],
@@ -83,14 +83,6 @@
       "authors": "Akçay S, Dinç Yavaş A, Poyrazoğlu HG et al.",
       "published": "2026 Oct 14",
       "query": "co-occurring disorders family therapy"
-    },
-    {
-      "title": "Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43104081/",
-      "journal": "Nature genetics",
-      "authors": "Colbert SMC, Koromina M, Hatoum AS et al.",
-      "published": "2026 Nov 27",
-      "query": "family law psychology addiction"
     },
     {
       "title": "Faith in Focus: Religiosity, Theological Conservatism, and ADHD.",
@@ -195,6 +187,14 @@
       "authors": "Forrest-Hammond R, Kopec A, Alcolea-Medina A et al.",
       "published": "2026 Dec",
       "query": "family drug treatment court effectiveness"
+    },
+    {
+      "title": "Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43104081/",
+      "journal": "Nature genetics",
+      "authors": "Colbert SMC, Koromina M, Hatoum AS et al.",
+      "published": "2026 Dec",
+      "query": "family law psychology addiction"
     },
     {
       "title": "The Right to Recover, the Right to Parent: Reproductive Justice and Family-Centered Care.",
