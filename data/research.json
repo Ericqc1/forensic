@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-11T05:06:25.101723+00:00",
+  "generated_at": "2026-12-12T04:56:21.902309+00:00",
   "label": "Peer-Reviewed Research",
   "count": 40,
   "errors": [],
   "items": [
+    {
+      "title": "Alcohol, cannabis use, and depression histories as markers of suicide attempts and medically serious suicide attempts: a longitudinal cohort study in Brazil.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43169012/",
+      "journal": "Lancet regional health. Americas",
+      "authors": "Damiano RF, Pan PM, Caye A et al.",
+      "published": "2027 Mar",
+      "query": "children of parents with substance use disorder"
+    },
     {
       "title": "Examining utilization of Peer Recovery Support Services in a child welfare system: Characteristics associated with enrollment, treatment initiation, and successful program completion.",
       "link": "https://pubmed.ncbi.nlm.nih.gov/42893771/",
@@ -83,14 +91,6 @@
       "authors": "Akçay S, Dinç Yavaş A, Poyrazoğlu HG et al.",
       "published": "2026 Oct 14",
       "query": "co-occurring disorders family therapy"
-    },
-    {
-      "title": "Faith in Focus: Religiosity, Theological Conservatism, and ADHD.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43103447/",
-      "journal": "International journal of psychiatry in medicine",
-      "authors": "Doiron R, Hill TD, Huang Y et al.",
-      "published": "2026 Nov 27",
-      "query": "children of parents with substance use disorder"
     },
     {
       "title": "Cognitive-behavioral conjoint therapy for posttraumatic stress disorder: A systematic review of outcomes, mechanisms, and clinical applications.",
