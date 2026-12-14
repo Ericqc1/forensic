@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:42:20.408038+00:00",
+  "generated_at": "2026-12-14T03:02:04.161938+00:00",
   "label": "Peer-Reviewed Research",
   "count": 40,
   "errors": [],
@@ -69,6 +69,14 @@
       "query": "co-occurring disorders family therapy"
     },
     {
+      "title": "Making Space for Autistic People with \"Complex Support Needs\": Recommendations for Inclusive Research Practices.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43178050/",
+      "journal": "Autism in adulthood",
+      "authors": "Tan DW, Blasko G, Girolamo T et al.",
+      "published": "2026 Oct 29",
+      "query": "co-occurring disorders family therapy"
+    },
+    {
       "title": "Global, regional, and national burden of unintentional poisoning, 1990-2023: results from the Global Burden of Disease Study 2023.",
       "link": "https://pubmed.ncbi.nlm.nih.gov/42945982/",
       "journal": "The Lancet. Public health",
@@ -83,14 +91,6 @@
       "authors": "Evans EA, Stopka TJ, Pivovarova E et al.",
       "published": "2026 Oct 23",
       "query": "family drug treatment court effectiveness"
-    },
-    {
-      "title": "Maternal Anxiety Symptoms, Sensory Processing, and Play Performance in Children Aged 4-6 Years with Autism Spectrum Disorder: A Cross-Sectional Study.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42940720/",
-      "journal": "Children (Basel, Switzerland)",
-      "authors": "Akçay S, Dinç Yavaş A, Poyrazoğlu HG et al.",
-      "published": "2026 Oct 14",
-      "query": "co-occurring disorders family therapy"
     },
     {
       "title": "Cognitive-behavioral conjoint therapy for posttraumatic stress disorder: A systematic review of outcomes, mechanisms, and clinical applications.",
@@ -173,12 +173,12 @@
       "query": "children of parents with substance use disorder"
     },
     {
-      "title": "Lessons Learned Related to the Sustainability of a Peer Support Program in Women's Health with a Call to Action for Women's Health.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43117676/",
-      "journal": "Maternal and child health journal",
-      "authors": "Newell S, Alali K, Lanzillotta J",
-      "published": "2026 Dec 1",
-      "query": "children of parents with substance use disorder"
+      "title": "Postpartum Parenting Stress Among Women Receiving Outpatient Treatment for Opioid Use Disorder.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43180362/",
+      "journal": "Women's health issues : official publication of the Jacobs Institute of Women's Health",
+      "authors": "Steely Smith MK, Hotchkiss E, Cucciare MA",
+      "published": "2026 Dec 12",
+      "query": "parental addiction child welfare outcomes"
     },
     {
       "title": "Implementation of rapid pan-microbial metagenomics in paediatric intensive care: a single-centre, prospective, observational study.",
@@ -253,6 +253,14 @@
       "query": "family drug treatment court effectiveness"
     },
     {
+      "title": "[Overview of the Activities of the Veszprém Day Therapy Unit from 2019 to 2026].",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43181075/",
+      "journal": "Psychiatria Hungarica : A Magyar Pszichiatriai Tarsasag tudomanyos folyoirata",
+      "authors": "Korim A, Englert T, Rácz Z et al.",
+      "published": "2026",
+      "query": "co-occurring disorders family therapy"
+    },
+    {
       "title": "Sustained abstinence after a methamphetamine-specific treatment program for pregnant and parenting women.",
       "link": "https://pubmed.ncbi.nlm.nih.gov/40998874/",
       "journal": "Scientific reports",
@@ -266,14 +274,6 @@
       "journal": "Journal of addiction medicine",
       "authors": "Schepis TS, Veliz PT, West BT et al.",
       "published": "2025 Nov-Dec 01",
-      "query": "parental addiction child welfare outcomes"
-    },
-    {
-      "title": "Social workers' perspectives on anti-Black racism and parenting outcomes for incarcerated pregnant women with substance use histories.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/40786726/",
-      "journal": "Journal of social work (London, England)",
-      "authors": "Martinez NG, Kramer CT, Hayes CM et al.",
-      "published": "2025 May",
       "query": "parental addiction child welfare outcomes"
     },
     {
