@@ -1,17 +1,9 @@
 {
-  "generated_at": "2026-12-14T03:01:55.957554+00:00",
+  "generated_at": "2026-12-15T09:18:14.162214+00:00",
   "label": "News",
   "count": 40,
   "errors": [],
   "items": [
-    {
-      "title": "Watch: New law helps California tribes keep kids out of foster care - CalMatters",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaTBQbW5NTVkyNXF2YTg5Q1U0SlI3R0NhWW5ta0xfYTF5eVNvVU9kOG53MHdlVDFNcklhcnJhanBmSkttZzllYjlndHlQM21qc3lmc1ZKRzFKbmdMOXkzcVlpRXljeXRXRE54UnNDbVZtYmdVZVZ1OS1QVndBa3B2TkZBZU14Z1Rzam5R?oc=5",
-      "source": "CalMatters",
-      "published": "Wed, 30 Oct 2024 07:00:00 GMT",
-      "summary": "Watch: New law helps California tribes keep kids out of foster care  CalMatters",
-      "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
-    },
     {
       "title": "Parental Drug Use Remains a Top Reason for Foster Care Entries - Child Trends",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONndjWWphWmVuLXlZbThXY2hDQzF4V0ItMUNDTGR3M3FWcXNyaEU4eFB1TEdaSDBsbnFEa1FiTDliOXR0NlFUU1lxb29UaUZKYU5XdVdqOGJMY25xVWxCcm5hM2ZMVnlEaWkxX181b3ZDaEtsaXgzNTBPbmNLVENkYmhlUTA?oc=5",
@@ -45,22 +37,6 @@
       "query": "\"parental substance use\" child welfare"
     },
     {
-      "title": "Olivia Munn gives husband John Mulaney random drug tests - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV1J1SWRIWk5iN3VNcUdibGZET3dxTk5zVmFFNjVwZVBiVnd5a2VBZzRtU3lrMUh1eGp1dmd6eUpWeVdlY292RHdUd1Y3UDZTc0x5N1Y5VmV0cEdjazVIaGd6Snl2VG9ZZDh1UGFidzdXSVZnOG1wNnhsYnR1S0pYYW80RzJWakMtZHIwZkFoMGJRYUUwMzhVMWR30gGfAUFVX3lxTFBOc0k5MTFRVnZRcWU5SzZ1SUFVY0dxdC11U3RsZzhuUVV0QktkbDQyUXA3OWZPN2pMWE1rblJaZFVSSHJEMEN5c3YzeFVlVTExVVAxMHEwWWEwb0luaE5YUXZncnU2MXJ0bVVEeWoydTJtRkVfSGk3ZHpNVF9iRWVtTmdIS1lRUXpQNG0wdHh2M25QV0dhZjhVaGp6QjEtUQ?oc=5",
-      "source": "Fox News",
-      "published": "Wed, 13 Nov 2024 08:00:00 GMT",
-      "summary": "Olivia Munn gives husband John Mulaney random drug tests  Fox News",
-      "query": "\"co-parenting\" addiction recovery"
-    },
-    {
-      "title": "Japan advances imperial family law reform amid succession concerns - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHpuSTN3YzUwcWNxZm1YVWZOX1JEbHVGLUFzY0hEY1g5T0gtN2JlRndGZWhVM1dYMFhUcmFIZlhEQW1ZdnB2N1J2Vml0Sk11OF80aGtTeUMxcHMxXy1UU3dWOHYtN3hpSW9tRkE3UVBzYm5aRnFJVUI4MGl6WnEzTFNkMU5PalZMYk55d21aN1dGTUh2X1ZsTjdTN0J5RE01bnFsNlV2eE9JSzBOaXBFREdB?oc=5",
-      "source": "Anadolu Ajansı",
-      "published": "Wed, 10 Jun 2026 07:00:00 GMT",
-      "summary": "Japan advances imperial family law reform amid succession concerns  Anadolu Ajansı",
-      "query": "\"family law reform\""
-    },
-    {
       "title": "Value-Based Pilot for Medicaid Members With Substance Use Disorder - The American Journal of Managed Care",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT1NEOEpzbHhzd2pDUDVfZUd3ZGl0UHhfb3F1bEFhNW5iTXoxcGhVc0o0SXBKZ2pXaTVCXzRMTEJXV3RheUdUUmxLNFh2T0hsSmJkUERWWmJYSmNKTEFSQXdYLTFTNkZNUlNiMmJjMF9nU2huSFdhOXI4SWVYcjREVFplWF9Ec3VUNExJSmd1aWZQeGFaVFZz?oc=5",
       "source": "The American Journal of Managed Care",
@@ -75,6 +51,14 @@
       "published": "Wed, 09 Dec 2026 12:00:00 GMT",
       "summary": "What’s the latest on 7-OH and kratom availability and addiction care?  Michigan Medicine",
       "query": "\"addiction treatment\" policy OR access OR insurance"
+    },
+    {
+      "title": "Shapiro Administration Invests $130K in Pennsylvania’s First Family Recovery - Commonwealth of Pennsylvania (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY0RuWlUtcUZscURwcEdmcjg3VEtpdTc1QXVHQ2hzekRPQkpCVUdNaW8wUElqTjNYNDJnRzdBbHFOcnNLeU40WVY2M2NNOUR1NUZLbks2emFWUXVkQW52YWxGT29mR0dWc1hYZFlpWTlIM01oQjZRT2hxNVV4U1ZkUkthQnVibTBDVGtfaERKUDliZTFPUTRqeE9YNlZmNVR2T1kzdXpDYURLQQ?oc=5",
+      "source": "Commonwealth of Pennsylvania (.gov)",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "summary": "Shapiro Administration Invests $130K in Pennsylvania’s First Family Recovery  Commonwealth of Pennsylvania (.gov)",
+      "query": "\"substance use disorder\" treatment OR policy"
     },
     {
       "title": "New program aims to give ‘hope’ to addiction recovering parents - Local 3 News",
@@ -125,6 +109,14 @@
       "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
     },
     {
+      "title": "Prenatal Substance Use Laws Inadvertently Endanger Healthy Families: A Review of Laws Affecting Pregnant Women in Recovery and Their Children - R Street Institute",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPa196VUUzMm9qYldzMWQ3WnRSU0Jsb2dheFF4RUhMWmZwWHktVV90VDlnNFpiYzRzNUpra0ZJODliUGltR1lPZ1RSQVlPY2RzUEt1M1pGdF9DcXF6VkpidnpEblQ3LXlCUG9NRVZ0ZXpSLVgwbTdabXM1VFhtTHRLYlNMQW9oLUlDYVlCUjZaakx0NXRJN0FXYVMxNWM1V0NTQm9KZzlsUHRsSWoteWlBVVBzLWlPc05WUEJkLUlCVEFFTEpTTkZIWTlqVnhrenNpTW5OSHVHLTVScHowYWF5cmZnOU11UEVLeVQ5T01VWWR5U3VhcUNMLVVBRGV1S19Dc3pFNQ?oc=5",
+      "source": "R Street Institute",
+      "published": "Tue, 20 May 2025 07:00:00 GMT",
+      "summary": "Prenatal Substance Use Laws Inadvertently Endanger Healthy Families: A Review of Laws Affecting Pregnant Women in Recovery and Their Children  R Street Institute",
+      "query": "\"parental substance use\" child welfare"
+    },
+    {
       "title": "BAMC named Center of Excellence for Substance Use Disorder Residential Treatment Program - Joint Base San Antonio (.mil)",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS0NFNmRCdjgzcTVjbVoxT3lGamltV3R2bHpveTJlNzRBMVJSRWJjM1M3V05jYmFYQjUzMnlSckR2SWMxM29aSl9CQ2hsN2QzSE1TY01kRGJZTEJGV0lFUEtiOER4UDU1eEVFOGg2d29idXIxSThQVHlReWNic3BaMGVCWEtsNm9fYWdneTBBWnhwdGg1RWVsVkR3Tml5ZGRLUTE4Y0traFdFQmdHOUU2WW5tUnYyNlRTc2JfclI1c2FKdHJTLVE?oc=5",
       "source": "Joint Base San Antonio (.mil)",
@@ -138,6 +130,14 @@
       "source": "www.ap.org",
       "published": "Tue, 17 Feb 2026 12:28:22 GMT",
       "summary": "Several ICE agents were arrested in recent months, showing risk of misconduct | The Associated Press  www.ap.org",
+      "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
+    },
+    {
+      "title": "Godfrey Man Faces Domestic Battery, Reporting Interference Charges In Jersey County - RiverBender.com",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1RzNkRzeE5reGlEM1JPRFFHUk1nZUt1WnhsczdPM0l3VkN2bzJNYkhtVTV1ZHVfb0xoM09nR0lRSmh5THhkYUxscUxDM3BRNTh0ODUxQUpuY2JpX3JhUHdXUFZabGtEMUJNZWVOU3h5S3dPM2tQVnZNOTFrRzE1Ynhzb1BRMG0yLTkwMmV6aC1qSTgwVlJRVW85LWM0S0JsX3duak9VRUM2RXhOTjhOV3VuZ1ZrZTBNWjJIRVh1U1pfT3pFWTk3MDRES1FjUQ?oc=5",
+      "source": "RiverBender.com",
+      "published": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "summary": "Godfrey Man Faces Domestic Battery, Reporting Interference Charges In Jersey County  RiverBender.com",
       "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
     },
     {
@@ -155,6 +155,14 @@
       "published": "Tue, 11 Jun 2024 07:00:00 GMT",
       "summary": "House seeks to drop reporting mandate for substance-exposed babies  The Boston Globe",
       "query": "\"child welfare\" \"substance exposed newborn\""
+    },
+    {
+      "title": "O’Dowd sets out plans to introduce a Jade’s Law to protect children - Department of Finance",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0xKb19qZ01VaDd2NFZrNEIwczJrUDQyY0NSUTh2Nm8xaDAwcEVVQzhUQ2xUWk4zS3Y3X1NIeGV4OTRRd0pCTGhrNEhRdDdOcWUxTG9wREFrRXNQQjEtSWcwdXNPQ1hjNFJxWkdqbWJ6UTVETjdHSGVtYldMR0ZyQi0wN2l0N3dEYzNRQlBXQTVJTDg3eFlIX0ViSlNMbGd5Z2tDNw?oc=5",
+      "source": "Department of Finance",
+      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "summary": "O’Dowd sets out plans to introduce a Jade’s Law to protect children  Department of Finance",
+      "query": "\"family law reform\""
     },
     {
       "title": "Miller, Tonko introduce bill to reduce barriers to addiction treatment - WV News",
@@ -237,12 +245,20 @@
       "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
     },
     {
-      "title": "Care for substance use disorder guide - American Medical Association | AMA",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2dEdktQNTM5YWNIRTlDN1lsdTZvbUtFYVBaNEgwaVFvVjltZ1Z4Y3Z1X05oNEZSdkZXUmg1OWRRLXFVa2NCQ0kyQjRXZ3h6aW9NX0ZIVjdaTVJLY1NEV2hVc3JEU2pWSVJUWjVqTUh0VElEWkx6UFRWUlltN01hYmNrQUZuYy1EYmhNLTNsbkpoVjVU?oc=5",
-      "source": "American Medical Association | AMA",
-      "published": "Thu, 24 Sep 2026 07:00:00 GMT",
-      "summary": "Care for substance use disorder guide  American Medical Association | AMA",
-      "query": "\"substance use disorder\" treatment OR policy"
+      "title": "How Jennifer Garner Has Stood by Ben Affleck During His Struggles With Addiction - Entertainment Tonight",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbW0td1FWejRfbkhaMUcyaWdGWlpDd2NYY3p4SDdKMmFiZzdNNjFVRHdfUmczQXJCNDhHUFNaT1BWbXpYTHZOTVptbnRoVnV1d0daT0ZKWno4eW1VVzhZRXFiWThSNVVVTzJ1Z1NfR2hrb2UycXhTS1M3T2xDY0laMlpsNFltS042TTVmZHEyTTdnbUhMYVFQZFl0WkQ?oc=5",
+      "source": "Entertainment Tonight",
+      "published": "Thu, 23 Aug 2018 07:00:00 GMT",
+      "summary": "How Jennifer Garner Has Stood by Ben Affleck During His Struggles With Addiction  Entertainment Tonight",
+      "query": "\"co-parenting\" addiction recovery"
+    },
+    {
+      "title": "Jamie Lee Curtis on her new film ‘Knives Out’ and her recovery from addiction - TODAY.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWElBQ1ZhX3E2MnFoOXB3WC1uemdxMHhvU2xTY3hEWmU4R1VhVUtlQlIyTWhCdWtITjAxMHNBTXdNVnBJRDdPY2kyZWswM0tFR1Qzb0d6UGRzdnRnUDBEN2FoTndCU2lRcndIUGdIZXJHU2RWSV9GN2FyakMyWUFHa2d1NmhFYzRjNE1kUWR2T3M3WEkzb1FqX1E3X0YtVjRrSllrSG9wRy0yQ0c4WXZ3el9NeFBGUQ?oc=5",
+      "source": "TODAY.com",
+      "published": "Thu, 21 Nov 2019 08:00:00 GMT",
+      "summary": "Jamie Lee Curtis on her new film ‘Knives Out’ and her recovery from addiction  TODAY.com",
+      "query": "\"co-parenting\" addiction recovery"
     },
     {
       "title": "ACLU, lawmakers petition to block CYFD strategy for drug-exposed babies - Searchlight New Mexico",
@@ -261,6 +277,14 @@
       "query": "\"co-parenting\" addiction recovery"
     },
     {
+      "title": "Consultation responses make ‘compelling’ case for cohabitation reform - Today's Family Lawyer",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUE5jSEtNUThPUV9UMk9rc18tclhVRmZ2cTBwOE8zb0k5RXZkMEVmazc2TTFLTXVXWXRQd0d6UU40aTNlMUVwSGYtaU5RUkhpejNZVENMWDNyYVB6Q2JlZjFzQVZrUFBoTEF2U2tLNEprOEh0U3FxQkp3RnVSQnRSMWVaeEowejM5V1Qxd1A5a2xVT01lY2MzS0VDdDVkTExZZnZF?oc=5",
+      "source": "Today's Family Lawyer",
+      "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+      "summary": "Consultation responses make ‘compelling’ case for cohabitation reform  Today's Family Lawyer",
+      "query": "\"family law reform\""
+    },
+    {
       "title": "Beyond the Clearinghouse: Why Child Welfare Must Advocate for Substance Use Treatment - The Imprint",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMFQyZ0tzdUNUMTFwZk5IUTJ6bWdaZXNuc0F2NmJSdTJlekF1UUJjX202cFVEVHNWU2pZRG9GTjJOcjhRM05DdWttVEJZY1EzYTMwQmVkbWV0d05ydDlObHZWSFVZOERaeUNYcHlqeE9XZ1FVYXlPUkQxc3ZhYmR4X3I1WEwwZ0dXcE5ZczloRHlTT0dOc1A2ZWp0MEkyX04wVjBNcTFOS1pFWFBrNTRYSEVzZ1Z6bzJ3NDFmUTVvbDk?oc=5",
       "source": "The Imprint",
@@ -275,22 +299,6 @@
       "published": "Thu, 15 Feb 2018 08:00:00 GMT",
       "summary": "Majority of Louisiana babies born to addicted mothers are sent home — by law  Shreveport Times",
       "query": "\"child welfare\" \"substance exposed newborn\""
-    },
-    {
-      "title": "African Rights Advocates Coordinate Response to Family Law Backlash - Inter Press Service",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmtmaDBsY2pzbG5yaUNmaGZzRE9tVGV6TFh4UTBteWUxZjU0amdKdWpweFJpNTQ2ZnNURE1nOXo5ZkFDa0Vkb0dLZGs2UzZqd0Z4NVdSNmNrSjR0Njl5RkNRLU9LZmFUc1lFS2pOdjBkZmNxMm11bXRnSGJfbjBTVXVzQnhBN2c3OUo2amZpWHRkX2VLZlVrODBKUTdLRmJNSkE?oc=5",
-      "source": "Inter Press Service",
-      "published": "Thu, 13 Aug 2026 07:00:00 GMT",
-      "summary": "African Rights Advocates Coordinate Response to Family Law Backlash  Inter Press Service",
-      "query": "\"family law reform\""
-    },
-    {
-      "title": "Noah Centineo and Will Poulter Talk New Drama ‘Union County’ - TODAY.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHF6WEItNlMxTDVUVlZjTFA3aHRESmVTR0dRa0YwY0ZYOUVGZGh1c1M0aVlvYjRFZG9ZU3YyR1NhVE1EX1lUd2RtaHJLZE1zR3U3OEYxZEZvN21fRDlKeEZVbnc0UTJmX2JuMGtpZGFYWUZma29PbE40OVRpX2I1NWtrSVZCcmJKSVVrX1lCWmRKNFY4QTZWQ2U4ZE5KRElG?oc=5",
-      "source": "TODAY.com",
-      "published": "Thu, 13 Aug 2026 07:00:00 GMT",
-      "summary": "Noah Centineo and Will Poulter Talk New Drama ‘Union County’  TODAY.com",
-      "query": "\"co-parenting\" addiction recovery"
     },
     {
       "title": "Journalists: New Data to Investigate the Consequences of Hospital Drug Testing at Childbirth - The Marshall Project",
@@ -315,14 +323,6 @@
       "published": "Thu, 10 Dec 2026 20:23:43 GMT",
       "summary": "Aimed at Reunifying Families, Family Treatment Court Coming to Eastern Panhandle  The Panhandle News Network",
       "query": "\"family drug court\" OR \"family treatment court\""
-    },
-    {
-      "title": "Parliament overhauls family law to strengthen child protection - Philenews",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDVDTE51RlUyb1JEdzAxdjFSNGlON29zaGVfZXJTQkxzYXA2SzhiN2t3aktIVWRzTzZJeVB0Y3l2OHlTbXNFbHR4T0RVSTY4b3VseUIyQUQ4cjlYWlRETnRBTmZIRW1xNHBha0pxUmMxMmp5ZWtSZ3FYVHJZR1JyUmtERk4ya0VRNzZSazNlcGlURTc1ZXVINHVkOS01d0QzcTR1bmNMNA?oc=5",
-      "source": "Philenews",
-      "published": "Thu, 10 Dec 2026 13:56:15 GMT",
-      "summary": "Parliament overhauls family law to strengthen child protection  Philenews",
-      "query": "\"family law reform\""
     }
   ]
 }
