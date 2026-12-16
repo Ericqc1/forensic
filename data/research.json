@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:18:22.617510+00:00",
+  "generated_at": "2026-12-16T05:28:42.807995+00:00",
   "label": "Peer-Reviewed Research",
   "count": 40,
   "errors": [],
@@ -101,14 +101,6 @@
       "query": "co-occurring disorders family therapy"
     },
     {
-      "title": "Longitudinal associations between parental rejection, school engagement and gaming disorder symptoms among Chinese adolescents: Disentangling between- and within-person effects.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42456204/",
-      "journal": "Addictive behaviors",
-      "authors": "Wang Z, Zhou X, Chen Y",
-      "published": "2026 Nov",
-      "query": "family law psychology addiction"
-    },
-    {
       "title": "Perinatal Insights Into Parenting, Pathways, and Addiction (PIPPA): Protocol for a Longitudinal, Strengths-Based Study in Flanders, Belgium.",
       "link": "https://pubmed.ncbi.nlm.nih.gov/42167138/",
       "journal": "JMIR research protocols",
@@ -171,6 +163,14 @@
       "authors": "Faraone SV, Brikell I, Doyle AE et al.",
       "published": "2026 Dec 7",
       "query": "children of parents with substance use disorder"
+    },
+    {
+      "title": "Modelling the health impacts of introducing an overdose prevention centre in two illustrative United Kingdom settings.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43192821/",
+      "journal": "Addiction (Abingdon, England)",
+      "authors": "Artenie A, Stone J, Hickman M et al.",
+      "published": "2026 Dec 15",
+      "query": "family law psychology addiction"
     },
     {
       "title": "Postpartum Parenting Stress Among Women Receiving Outpatient Treatment for Opioid Use Disorder.",
