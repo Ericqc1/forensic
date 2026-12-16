@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:28:35.393989+00:00",
+  "generated_at": "2026-12-16T20:40:12.633050+00:00",
   "label": "News",
   "count": 40,
   "errors": [],
@@ -21,14 +21,6 @@
       "query": "\"child welfare\" \"substance exposed newborn\""
     },
     {
-      "title": "What Families Should Know About Video Game Addiction - Institute for Family Studies",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQW9Ndm1PYkQ0dE1xQ2tpMU9LcFFsVk9GeVpucjhoalVYOTJMZlBGRzhqV19PczAxbmFzMmRYSG5IeWRxZVhjLXp6eE9ocU05STMzUVlGRmhmbmtPSVpkSklOX0NOY3ZfWWRwbzk3OVMwMklWQWFyakMwZTBSOEk3VlJIZWRGdw?oc=5",
-      "source": "Institute for Family Studies",
-      "published": "Wed, 20 Nov 2019 08:00:00 GMT",
-      "summary": "What Families Should Know About Video Game Addiction  Institute for Family Studies",
-      "query": "\"co-parenting\" addiction recovery"
-    },
-    {
       "title": "ACLU, New Mexico lawmakers petition state Supreme Court to block infant-removal policy - Source New Mexico",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2IwenlQeTYzTVFsQnRTMHF2Qnhuc1Fadkw4d0VxazkxR2QyUFc0dk5iYk9XcVVDODNzRzliMi1zSlhYMXlxZVRHOHpVZmMwNHpNRURGNDlaZ0htT2xZbkJqQU9sSlVxUzhRTGV4TEUyc1RTelRHZlc5ajJKSWhSbzItQ2JxSW44Y3pCdE1zWG1KNFdCcU5QTEJXNWFDZEJFZHBab0Q3YUVjV2s1OGwtVUNYMVJEM1p3Y2c?oc=5",
       "source": "Source New Mexico",
@@ -45,12 +37,28 @@
       "query": "\"parental substance use\" child welfare"
     },
     {
-      "title": "Piloting the Linkage of Child Welfare and Medicaid Data - RTI International",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNG5LMEI1cmpmd1AtNUY2b1ZUZkQtMVhydU1DOE1iTzhabWtWMElLV3otbDVIWno3MEFBd2RmNHRzZ2g4eVVuVWlsMjRFWkh0VnFNWmdjNElFbWMxN0xtQTRwRGRoVkpmYy1nM1VOZXJzbThickU0T0JXdXItdGNKZQ?oc=5",
-      "source": "RTI International",
-      "published": "Wed, 17 May 2023 07:00:00 GMT",
-      "summary": "Piloting the Linkage of Child Welfare and Medicaid Data  RTI International",
-      "query": "\"parental substance use\" child welfare"
+      "title": "GLP-1s found to boost opioid-use disorder drug - Harvard Gazette",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQmlEc3ZRQnZwU3ZPT1N6SEd3ZnpjbzVCejBRWHFueVAyUWlURDlkNGQ1VGFObS1KczhEUGNqTmlHSWpHdHJGaTlJVzlRQWoyc014b2w1MkE3RURjTFEzTGZQNUF4WXFwM0YxS2xBN1FYbjk2M0tkU3B6QkFxRllmenVkMDNwNllHZzBsZFVMSWlQT01LTVJqWjlB?oc=5",
+      "source": "Harvard Gazette",
+      "published": "Wed, 16 Dec 2026 17:48:47 GMT",
+      "summary": "GLP-1s found to boost opioid-use disorder drug  Harvard Gazette",
+      "query": "\"substance use disorder\" treatment OR policy"
+    },
+    {
+      "title": "UAMS Researcher Finds Childcare Largely Unavailable at Substance Use Disorder Treatment Centers - UAMS News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcW5WWEpnanVreW4yLWg3NElETmRGanVPUHdYbzBtRzl3ZlcxWG1JZkdKTjJjaEZsbi1vSmR3U29VNmZ3SWhOX3ZBQlF6TDZsWi1vY1BZRmNvbE41dVcxVlFHMDd2a3ZWVDhDU3lza0ZoV3Fta3VOOUtFdVFwNTJObXhYb3NUVTNuRmZGRzhGdHpWeUdENERaTU1YX19jNDJpRUNjWnA0NzZMWTBPdmNHYm5PV3BwSHlOR2o2Wk1PaG9KeG5iQ01hRQ?oc=5",
+      "source": "UAMS News",
+      "published": "Wed, 16 Dec 2026 17:04:07 GMT",
+      "summary": "UAMS Researcher Finds Childcare Largely Unavailable at Substance Use Disorder Treatment Centers  UAMS News",
+      "query": "\"substance use disorder\" treatment OR policy"
+    },
+    {
+      "title": "Rehab owner gets 2 years in prison after paying nearly $1 million for addiction patient referrals - Medical Daily",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQajJHSnM4dWlQc0JOcWZEU3ZrUHdrbkR5N2tSSzZYekZzOEtybVByLXFDQlpmaXpNNkNmOHFGODYxUGswYUxnM1dJYjFLZWZnYVN4TFlIUmJBWVhCcEY2SXBwZmVvd2dWazh0bzh0Y0lsVHFqb2c2T3hGR0d1Z1pzMjVqc1JSTEhiWk9KQVFNQTFIRmM?oc=5",
+      "source": "Medical Daily",
+      "published": "Wed, 16 Dec 2026 02:41:58 GMT",
+      "summary": "Rehab owner gets 2 years in prison after paying nearly $1 million for addiction patient referrals  Medical Daily",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
     },
     {
       "title": "What’s the latest on 7-OH and kratom availability and addiction care? - Michigan Medicine",
@@ -117,12 +125,20 @@
       "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
     },
     {
-      "title": "Federal Cuts to Medicaid Threaten Major Expansion in Medicaid-Funded Opioid Addiction Treatment - Urban Institute",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGh5T002LWQwVWtwbTY2bl96Q3EyWWlybEhhenIxNEVqWDgwdjAtTmVHalE4eXg2RDY2Q1RmaHVMX3VveW92dXI3R2cwNnpWLWhUWEdJc3RNQmlyaG0xTE1Na2R5X3o3cm5vaFV3THZyazJaOFBqWnJYRnk5dHp5UXNTRThCSGJHNk9WczN2d2NyQnkxQ19RUHVweUx5NkI2b0I4RG1UaFJMOWxkdmZSRER3?oc=5",
-      "source": "Urban Institute",
-      "published": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "summary": "Federal Cuts to Medicaid Threaten Major Expansion in Medicaid-Funded Opioid Addiction Treatment  Urban Institute",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
+      "title": "Addressing Substance Abuse in Divorce and Co-Parenting Cases - WTVR.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGJqMGd1RFJfaDUyamdMd0JMeXdmRGlCcjhDdllabnlHeDQ1Mmd1aXJDRmdETTk4cy1QSXo1Y2JHcUpacFlwaXBkeVFzc2tSYUpUbTdPRGtEQzBOV1FUaHZnZ2FrVDNDMDEzd09ZSTlJLWFSYTQ5WDVKcU1HSVJIWE1VYU1xeVZZOEhuam41VFFrczNFRXBqYU83RTJOQkUxZ1lldEx6YzRtSzBSS1c4?oc=5",
+      "source": "WTVR.com",
+      "published": "Tue, 17 Mar 2026 07:00:00 GMT",
+      "summary": "Addressing Substance Abuse in Divorce and Co-Parenting Cases  WTVR.com",
+      "query": "\"co-parenting\" addiction recovery"
+    },
+    {
+      "title": "Several ICE agents were arrested in recent months, showing risk of misconduct | The Associated Press - www.ap.org",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSUZfTDRja0FBQ1pqanVrOGpPOFFWajB5YnJ0eUV5aWtyQWJ4WUd6RFpqSndLdEF0VURKMGlQU2dxUGlIdzRpWnVtU2FxUGNYbi1IcjYwMmdaaDM1Uy1xcEM0TE1TSnI5Rzhoc19BTG9feFJOOHJiV1gtNmV0eDBBTkFKUUZjaWRXWXlTdzRKWWpkaXVoS3A0VmU2SlNGY2tlRHBUNU5teE5XX1N2N1R0TEhDLWxqQWgydkp4cVI2Q2VHRE5pSk1V?oc=5",
+      "source": "www.ap.org",
+      "published": "Tue, 17 Feb 2026 12:28:22 GMT",
+      "summary": "Several ICE agents were arrested in recent months, showing risk of misconduct | The Associated Press  www.ap.org",
+      "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
     },
     {
       "title": "Insurance fraud crackdowns placing stress on mental health, addiction treatment facilities - WHIO TV",
@@ -139,30 +155,6 @@
       "published": "Tue, 15 Dec 2026 23:02:26 GMT",
       "summary": "Insurance fraud crackdowns placing stress on mental health, addiction treatment facilities  WHIO TV",
       "query": "\"addiction treatment\" policy OR access OR insurance"
-    },
-    {
-      "title": "CKMHC Receives Federal Grant Awards to Expand Behavioral Health Services - Salina Post",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lSGVlYjVlWDVFajhNQ1JsX3h6cVNKS2JZY0F5ZFNUV1ozNVo5d2hOR3JpbU1DOGlZSTJUTmQxd0tJblU0cDFqWUZLajlpaXNua2ktNFNOdTZidnFNdDFMOTJWSllNRkR1U1pwcjZLRFdTS0U?oc=5",
-      "source": "Salina Post",
-      "published": "Tue, 15 Dec 2026 21:21:56 GMT",
-      "summary": "CKMHC Receives Federal Grant Awards to Expand Behavioral Health Services  Salina Post",
-      "query": "\"substance use disorder\" treatment OR policy"
-    },
-    {
-      "title": "Central Kansas Mental Health Center Secures Dual Federal Grants - KSAL News",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmFxNGZ1Z05HUU9ERi1HRVQzcnRaNGJJdkZkZUl0SV92dEUxUzIxclMyY1pJb3RhOVhjNmxrWnJCYU41WW95VjNQbWFhSEk5R3ozd04tUFd3VHVhREZCLXVFQzJOX1BMaThDMUZLcTlVbjlxTDd6d21BdDJxMlV5TlZ2UjJDcWlmcllqX29n?oc=5",
-      "source": "KSAL News",
-      "published": "Tue, 15 Dec 2026 16:43:44 GMT",
-      "summary": "Central Kansas Mental Health Center Secures Dual Federal Grants  KSAL News",
-      "query": "\"substance use disorder\" treatment OR policy"
-    },
-    {
-      "title": "Rethinking Rehabilitation for Women in Prison - Council on Criminal Justice",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtSENLVDBfRU8xZkNWRlVkYng1NHdwSVVHZTJjSHloZjVwUFJHTEdVT0pGeDdYSWlSaGdRRFhHdExvNGtWSjZjTTJZX2wzR1VDZy1lVXNmRjdoYnBXY1ZoS2Z0TzYwUWh0Q0wyUEI0Y1lMZXRsVGgzTnVR?oc=5",
-      "source": "Council on Criminal Justice",
-      "published": "Tue, 14 Jul 2026 23:44:06 GMT",
-      "summary": "Rethinking Rehabilitation for Women in Prison  Council on Criminal Justice",
-      "query": "\"co-parenting\" addiction recovery"
     },
     {
       "title": "Godfrey Man Faces Domestic Battery, Reporting Interference Charges In Jersey County - RiverBender.com",
@@ -197,14 +189,6 @@
       "query": "\"family law reform\""
     },
     {
-      "title": "Incarcerated Wisconsinites describe the impact of opioid addiction treatment behind bars - Wisconsin Examiner",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV1FDMHk2d09Lbk8ybnkwb0lYZUhYbmlwbzdYY0kwUUNXQmRJamt3SndnY2dkYW52MWYxZlZxNnI0N1d2cGJhM3hzZ01RSThndXE3b3hLU1ZKQi1iZ2VWQzZTZFl4V0w2YnRZTjZQNmZPeHVfbW4xdEdkN1JaWjYwNTNTUXVSQWlZcEl2STc3LW9naGV2WE1WOHA4V0dJMG5fc3JqMmFxbHUzcDB2VzhmNmFCN1NFTWtkRlpWLU4tTVlWV213QjhiLXh3?oc=5",
-      "source": "Wisconsin Examiner",
-      "published": "Tue, 08 Dec 2026 18:47:01 GMT",
-      "summary": "Incarcerated Wisconsinites describe the impact of opioid addiction treatment behind bars  Wisconsin Examiner",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
-    },
-    {
       "title": "The Most Powerful Force for Family Court Reform Might Be Law School - insightintoacademia.com",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIT0hXbzVmVlg1aGZ0a011YWlzYjc2SXRaYW1GTFB4U0dNX19tczNraDREX19GVjRKenVUbjRoclNXOWt6RV85WGd4NnVob0tibEt4ZmVBOGNCNG5QT2M5UkNB?oc=5",
       "source": "insightintoacademia.com",
@@ -237,12 +221,12 @@
       "query": "\"family law reform\""
     },
     {
-      "title": "Public Health Leaders Share Innovations in Opioid Settlement Fund Spending at Bloomberg Center Panel Discussion - Johns Hopkins Bloomberg School of Public Health",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxObjdvRE9Ed0hUQUlEeEwyeEdIWFlCYm8xZXp6V3hDZUlMM3FyV3ZqRWVQWkNSUGFMNm95ZmNtWDh1eC1LeWxqc3kzY3BFNVNNd1YzYWxGazEtaktYcDF1OVVQenE2UmtDbzZ5NWlXdVBoUjJGbWhTb3NfdGJmZVNiSjY5MzlTQmJBRFJaQmpyTFotMkRXeF9vVVF4TXNmSDFTWDNFdThELVM4QlQ4RnctMV9Va2xzQjZua011MGlJVTdSTFFzOER1cGRJeFJIT0xhQ1NoVmVmTTVLdjRRc1hZN0Q2UUJXVFRZSU5sdnVydXVqZVNHVV82dEJQTWZWTmV1d21LYWJmQTZNeXpDcC05NDlnYjF6TE1aRDE4?oc=5",
-      "source": "Johns Hopkins Bloomberg School of Public Health",
-      "published": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "summary": "Public Health Leaders Share Innovations in Opioid Settlement Fund Spending at Bloomberg Center Panel Discussion  Johns Hopkins Bloomberg School of Public Health",
-      "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
+      "title": "How Ben Affleck Is Putting the Focus on His Family After Rehab: \"He Loves His Kids More Than Anything\" - E! News",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTkZpNVFvSVdUa2syUGo0NG9uVzhtVHVYY2R2ODlJUnlSbDg4eW9UOEVpUjZ5dk5aalhZVzZtTFdWODJTLTJ6UVU1cUluUHhtOU16ak02T2t0eVpEMXgwLU1zVjBjN29xWU93U0NXenZZcnNhQjZYUFZMVHEzcFRKMTBxQm9veDVvbHU5UUpfTHpIR3dWd0xmSnlEeEEtelZLNFVoLWN5eS1vTU9sTlR2aTBtOFJobGdTM3FWLUhuXzk4RTFRVk1FTmtlakc5QW1Y?oc=5",
+      "source": "E! News",
+      "published": "Thu, 30 Mar 2017 07:00:00 GMT",
+      "summary": "How Ben Affleck Is Putting the Focus on His Family After Rehab: \"He Loves His Kids More Than Anything\"  E! News",
+      "query": "\"co-parenting\" addiction recovery"
     },
     {
       "title": "A state gave sheriffs 20% of its opioid settlement cash. We followed the money - STAT",
@@ -253,12 +237,12 @@
       "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
     },
     {
-      "title": "Model legislation for audit requirements for opioid settlement fund recipients - Reason Foundation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYTVVMXZTNkFYQ1dXbTJaMlI4alNrTTZEUzhaMUttc2VKTy0tTHZCOWlKMll0Y2pKUDdpSGFOOXUwZlh4cnBSb01mNTRXNnpUdFM2YzlDekhtVTRfSlE0cks5X2NNVFBpcFFmcUJXTGRmMlhXUEZJaDhXLUozM1lYWUMwMk1zOXduZTNkODQzOW0tRFdvWEFKOV9HamR3SFlMSlZxTkgwaXRFR09saFE?oc=5",
-      "source": "Reason Foundation",
-      "published": "Thu, 26 Mar 2026 07:00:00 GMT",
-      "summary": "Model legislation for audit requirements for opioid settlement fund recipients  Reason Foundation",
-      "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
+      "title": "Colin Farrell Credits Fatherhood With Transforming His Recovery - cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13T2RLd294QUt6b0gySEo5OVlLQUY2YlhGTE9JaXVrcy1Da2RUeUw0N3FmVDdkaTJEWkF1RDB1UV9fSDdINkwxTV8zYmpvQlRER01BeGZFSnNiUlI4bnhrTy1DdDhrdlM4WHZhXzZLVlBreU1Qb3JoLUl4RFY?oc=5",
+      "source": "cwibc.co.id",
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "summary": "Colin Farrell Credits Fatherhood With Transforming His Recovery  cwibc.co.id",
+      "query": "\"co-parenting\" addiction recovery"
     },
     {
       "title": "Care for substance use disorder guide - American Medical Association | AMA",
@@ -267,22 +251,6 @@
       "published": "Thu, 24 Sep 2026 07:00:00 GMT",
       "summary": "Care for substance use disorder guide  American Medical Association | AMA",
       "query": "\"substance use disorder\" treatment OR policy"
-    },
-    {
-      "title": "Children Living with Parents Who Have a Substance Use Disorder - SAMHSA (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUkwWDhXZ21fcnlOUU44Q1ZFY2FVSGxSRFhaR2xDYW5wQzFTaUl1NTdUZFhkckxYWW9uOUJ5Snd3bUZXQmg4N1Y0NXhpbTBCc3Z6bDdFWlR6aFhkaVhxQlhUZEc5STMxaUQ0OWFUV3k1THlzQW1FT0RwYWR4cjhFTlJVbldRT0pT?oc=5",
-      "source": "SAMHSA (.gov)",
-      "published": "Thu, 24 Aug 2017 07:00:00 GMT",
-      "summary": "Children Living with Parents Who Have a Substance Use Disorder  SAMHSA (.gov)",
-      "query": "\"parental substance use\" child welfare"
-    },
-    {
-      "title": "How Jennifer Garner Has Stood by Ben Affleck During His Struggles With Addiction - Entertainment Tonight",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbW0td1FWejRfbkhaMUcyaWdGWlpDd2NYY3p4SDdKMmFiZzdNNjFVRHdfUmczQXJCNDhHUFNaT1BWbXpYTHZOTVptbnRoVnV1d0daT0ZKWno4eW1VVzhZRXFiWThSNVVVTzJ1Z1NfR2hrb2UycXhTS1M3T2xDY0laMlpsNFltS042TTVmZHEyTTdnbUhMYVFQZFl0WkQ?oc=5",
-      "source": "Entertainment Tonight",
-      "published": "Thu, 23 Aug 2018 07:00:00 GMT",
-      "summary": "How Jennifer Garner Has Stood by Ben Affleck During His Struggles With Addiction  Entertainment Tonight",
-      "query": "\"co-parenting\" addiction recovery"
     },
     {
       "title": "ACLU, lawmakers petition to block CYFD strategy for drug-exposed babies - Searchlight New Mexico",
@@ -317,12 +285,44 @@
       "query": "\"parental substance use\" child welfare"
     },
     {
+      "title": "From opioid settlement transparency to banking deserts, think tank founder talks policy issues in N.M. - Santa Fe New Mexican",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOLWZmdXFsdjkxZG9TVGs1ejFrU0VZY0ZNcm54Qk1XRTl6QXV2YzRGdGdVdUFTLXpGeTI5LWdCRzVtZWV2QmdHWGYxY0VmQXZWS3NCa2RjeVVUd01uQ25VQU01eHZXa0NiY1Y1Q1pIbWRYdEljQldRR2cyOUFvOFY4TjR3X1RRc2hxUEVQZFpsTlNaLUNud0lIWnV2M0hGRWQyeHNicndpb2NmLW81YkZ4R0R4b0ZDUEQwVl82c0tBWkY4UVlZWFdVTENCRUE0Vk1TcHUwaXk5clY0SlAxcU9LdmtzdS1CZHRiQ2c3RVdoSy1PQjEzWjN4YzRYejJhVm45YlliUmt1a3lrMVpUWGpwRFQ2UmFTRmNxYklrd2tTN185cUxFMUE?oc=5",
+      "source": "Santa Fe New Mexican",
+      "published": "Thu, 13 Aug 2026 07:00:00 GMT",
+      "summary": "From opioid settlement transparency to banking deserts, think tank founder talks policy issues in N.M.  Santa Fe New Mexican",
+      "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
+    },
+    {
       "title": "Journalists: New Data to Investigate the Consequences of Hospital Drug Testing at Childbirth - The Marshall Project",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNjZtSDhKTl9CMnRrS0F6NjZtUEJLQ2JPVWhkdjVnbWk0QmpsUE5SSU5pdnFBWTJQUW5XTC05TWVnT1hhcl9pcW9lMWt2ZmxzZVpGd1V4Ym5mWTlWU2Z2LVlHYVVtZmZXWEdBbkFyeEtwRTdWQS1CTkF6UW9BelFxcUx3UFlGVFUtaGNOS1kyTjlhWHpLZ0RtQnJ3?oc=5",
       "source": "The Marshall Project",
       "published": "Thu, 12 Feb 2026 08:00:00 GMT",
       "summary": "Journalists: New Data to Investigate the Consequences of Hospital Drug Testing at Childbirth  The Marshall Project",
       "query": "\"child welfare\" \"substance exposed newborn\""
+    },
+    {
+      "title": "Family Treatment Court arrives in Eastern Panhandle with goal of reunifying families - WV MetroNews",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTTBhZHJrYnlUTnVUN2FLbkg2VkdWazhMTmtrVVp5QXc4X2RsWXgtNHhEcEJLWEoyMlUwZjU3aVNSaHZ3SmJGb0xLakZHcVF1Z2w0aE0zeDZNYUQ0R2JVSnFnRUVrVTRtMEROLVlSaE1JOThTZXJYcFFETzJ1YVd5a3BsOTNCMUJHT0k2YjJmbGdDZ0RWV2NIRlhFN2x2ckxrNzlYbHdYcFhQek9MTV9iSHBqcTJESURhTkVCRg?oc=5",
+      "source": "WV MetroNews",
+      "published": "Thu, 10 Dec 2026 23:44:34 GMT",
+      "summary": "Family Treatment Court arrives in Eastern Panhandle with goal of reunifying families  WV MetroNews",
+      "query": "\"family drug court\" OR \"family treatment court\""
+    },
+    {
+      "title": "Aimed at Reunifying Families, Family Treatment Court Coming to Eastern Panhandle - The Panhandle News Network",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcXktd1FnRkhyalpfM0dxV1FxS3k4WkJpN3h6bjRHTE95b0o5b3FRdkFLYm9CNTdLOEZMbDFENWQ4SlZhZEFZdDBmOGlyaUhyRWFWZlJ0QzlRZGtwbGczaVQ1aWlXWEhVV2FyUExKakFwVUd4SnpiZEFwd1V0YTlOQkE2cU5Wb2c4ZlRweHllelhheWVPa0hmYXh6T2M4SXh3SUVWYUpxVklSV1pMbU16SXNDcVExZmdUaGdLYVZmSHE4Zw?oc=5",
+      "source": "The Panhandle News Network",
+      "published": "Thu, 10 Dec 2026 20:23:43 GMT",
+      "summary": "Aimed at Reunifying Families, Family Treatment Court Coming to Eastern Panhandle  The Panhandle News Network",
+      "query": "\"family drug court\" OR \"family treatment court\""
+    },
+    {
+      "title": "Parliament overhauls family law to strengthen child protection - Philenews",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDVDTE51RlUyb1JEdzAxdjFSNGlON29zaGVfZXJTQkxzYXA2SzhiN2t3aktIVWRzTzZJeVB0Y3l2OHlTbXNFbHR4T0RVSTY4b3VseUIyQUQ4cjlYWlRETnRBTmZIRW1xNHBha0pxUmMxMmp5ZWtSZ3FYVHJZR1JyUmtERk4ya0VRNzZSazNlcGlURTc1ZXVINHVkOS01d0QzcTR1bmNMNA?oc=5",
+      "source": "Philenews",
+      "published": "Thu, 10 Dec 2026 13:56:15 GMT",
+      "summary": "Parliament overhauls family law to strengthen child protection  Philenews",
+      "query": "\"family law reform\""
     }
   ]
 }
