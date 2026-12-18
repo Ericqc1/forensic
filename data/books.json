@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-17T17:31:12.144206+00:00",
+  "generated_at": "2026-12-18T17:15:11.736113+00:00",
   "label": "Books",
   "count": 20,
   "errors": [],
   "items": [
+    {
+      "title": "Welcome to the Family",
+      "authors": "Kate Gray",
+      "published": "2026",
+      "link": "https://openlibrary.org/works/OL47246078W",
+      "description": "",
+      "thumbnail": "",
+      "query": "addiction psychology family"
+    },
     {
       "title": "Family Lies",
       "authors": "Angela Henry",
@@ -63,15 +72,6 @@
       "authors": "Robert Weiss, Kim Buck",
       "published": "2022",
       "link": "https://openlibrary.org/works/OL26513682W",
-      "description": "",
-      "thumbnail": "",
-      "query": "addiction psychology family"
-    },
-    {
-      "title": "Lost and Found",
-      "authors": "Kim \"Tip\" Frank",
-      "published": "2022",
-      "link": "https://openlibrary.org/works/OL31106501W",
       "description": "",
       "thumbnail": "",
       "query": "addiction psychology family"
