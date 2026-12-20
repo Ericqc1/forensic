@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:23:20.489870+00:00",
+  "generated_at": "2026-12-20T16:38:18.482519+00:00",
   "label": "News",
   "count": 40,
   "errors": [],
@@ -21,14 +21,6 @@
       "query": "\"child welfare\" \"substance exposed newborn\""
     },
     {
-      "title": "What Families Should Know About Video Game Addiction - Institute for Family Studies",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQW9Ndm1PYkQ0dE1xQ2tpMU9LcFFsVk9GeVpucjhoalVYOTJMZlBGRzhqV19PczAxbmFzMmRYSG5IeWRxZVhjLXp6eE9ocU05STMzUVlGRmhmbmtPSVpkSklOX0NOY3ZfWWRwbzk3OVMwMklWQWFyakMwZTBSOEk3VlJIZWRGdw?oc=5",
-      "source": "Institute for Family Studies",
-      "published": "Wed, 20 Nov 2019 08:00:00 GMT",
-      "summary": "What Families Should Know About Video Game Addiction  Institute for Family Studies",
-      "query": "\"co-parenting\" addiction recovery"
-    },
-    {
       "title": "ACLU, New Mexico lawmakers petition state Supreme Court to block infant-removal policy - Source New Mexico",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2IwenlQeTYzTVFsQnRTMHF2Qnhuc1Fadkw4d0VxazkxR2QyUFc0dk5iYk9XcVVDODNzRzliMi1zSlhYMXlxZVRHOHpVZmMwNHpNRURGNDlaZ0htT2xZbkJqQU9sSlVxUzhRTGV4TEUyc1RTelRHZlc5ajJKSWhSbzItQ2JxSW44Y3pCdE1zWG1KNFdCcU5QTEJXNWFDZEJFZHBab0Q3YUVjV2s1OGwtVUNYMVJEM1p3Y2c?oc=5",
       "source": "Source New Mexico",
@@ -43,6 +35,14 @@
       "published": "Wed, 18 Feb 2026 08:00:00 GMT",
       "summary": "National Study Highlights How State Policies and Child Welfare Reforms Shape Maternal Health and Substance Use Outcomes  Johns Hopkins Bloomberg School of Public Health",
       "query": "\"parental substance use\" child welfare"
+    },
+    {
+      "title": "GLP-1s found to boost opioid-use disorder drug - Harvard Gazette",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQmlEc3ZRQnZwU3ZPT1N6SEd3ZnpjbzVCejBRWHFueVAyUWlURDlkNGQ1VGFObS1KczhEUGNqTmlHSWpHdHJGaTlJVzlRQWoyc014b2w1MkE3RURjTFEzTGZQNUF4WXFwM0YxS2xBN1FYbjk2M0tkU3B6QkFxRllmenVkMDNwNllHZzBsZFVMSWlQT01LTVJqWjlB?oc=5",
+      "source": "Harvard Gazette",
+      "published": "Wed, 16 Dec 2026 18:02:34 GMT",
+      "summary": "GLP-1s found to boost opioid-use disorder drug  Harvard Gazette",
+      "query": "\"substance use disorder\" treatment OR policy"
     },
     {
       "title": "UAMS Researcher Finds Childcare Largely Unavailable at Substance Use Disorder Treatment Centers - UAMS News",
@@ -67,14 +67,6 @@
       "published": "Wed, 09 Dec 2026 08:00:00 GMT",
       "summary": "What’s the latest on 7-OH and kratom availability and addiction care?  Michigan Medicine",
       "query": "\"addiction treatment\" policy OR access OR insurance"
-    },
-    {
-      "title": "Shapiro Administration Invests $130K in Pennsylvania’s First Family Recovery - Commonwealth of Pennsylvania (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY0RuWlUtcUZscURwcEdmcjg3VEtpdTc1QXVHQ2hzekRPQkpCVUdNaW8wUElqTjNYNDJnRzdBbHFOcnNLeU40WVY2M2NNOUR1NUZLbks2emFWUXVkQW52YWxGT29mR0dWc1hYZFlpWTlIM01oQjZRT2hxNVV4U1ZkUkthQnVibTBDVGtfaERKUDliZTFPUTRqeE9YNlZmNVR2T1kzdXpDYURLQQ?oc=5",
-      "source": "Commonwealth of Pennsylvania (.gov)",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "summary": "Shapiro Administration Invests $130K in Pennsylvania’s First Family Recovery  Commonwealth of Pennsylvania (.gov)",
-      "query": "\"substance use disorder\" treatment OR policy"
     },
     {
       "title": "New program aims to give ‘hope’ to addiction recovering parents - Local 3 News",
@@ -130,14 +122,6 @@
       "source": "WHIO TV",
       "published": "Tue, 15 Dec 2026 23:30:00 GMT",
       "summary": "Insurance fraud crackdowns placing stress on mental health, addiction treatment facilities  WHIO TV",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
-    },
-    {
-      "title": "‘Housing First’ Can Be Deadly for Addicted Homeless People - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTVVbF9DQWV1RE1MVUtxUmRSdlBaM29vaklaelA3TU56dlAyNjM1dEJSdzlOOTk2WVcyT1R2aFRtTkh3NTVTbFF6LU4wSGNqQVpYckFkcF9WNUNteGNrQXRWU2RoZmZoeGwxYTZ2RXp2ak1vdWFmTEJpQ0VhSDdkVXdTc0dUOUU?oc=5",
-      "source": "The New York Times",
-      "published": "Tue, 15 Dec 2026 20:00:05 GMT",
-      "summary": "‘Housing First’ Can Be Deadly for Addicted Homeless People  The New York Times",
       "query": "\"addiction treatment\" policy OR access OR insurance"
     },
     {
@@ -197,6 +181,14 @@
       "query": "\"substance use disorder\" treatment OR policy"
     },
     {
+      "title": "Incarcerated Wisconsinites describe the impact of opioid addiction treatment behind bars - Wisconsin Examiner",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV1FDMHk2d09Lbk8ybnkwb0lYZUhYbmlwbzdYY0kwUUNXQmRJamt3SndnY2dkYW52MWYxZlZxNnI0N1d2cGJhM3hzZ01RSThndXE3b3hLU1ZKQi1iZ2VWQzZTZFl4V0w2YnRZTjZQNmZPeHVfbW4xdEdkN1JaWjYwNTNTUXVSQWlZcEl2STc3LW9naGV2WE1WOHA4V0dJMG5fc3JqMmFxbHUzcDB2VzhmNmFCN1NFTWtkRlpWLU4tTVlWV213QjhiLXh3?oc=5",
+      "source": "Wisconsin Examiner",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "summary": "Incarcerated Wisconsinites describe the impact of opioid addiction treatment behind bars  Wisconsin Examiner",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
+    },
+    {
       "title": "The Most Powerful Force for Family Court Reform Might Be Law School - insightintoacademia.com",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIT0hXbzVmVlg1aGZ0a011YWlzYjc2SXRaYW1GTFB4U0dNX19tczNraDREX19GVjRKenVUbjRoclNXOWt6RV85WGd4NnVob0tibEt4ZmVBOGNCNG5QT2M5UkNB?oc=5",
       "source": "insightintoacademia.com",
@@ -229,12 +221,28 @@
       "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
     },
     {
+      "title": "Family advice: I want my ex-wife to know I've changed. It might do more harm than good. - Slate",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUERXelJITy1WbklITWRRRlB3MERhU1paYWRIVTN2bEQ5WkNNVmdiZXBDQ25xZ1pCMHJ6NG1xUGhuNWlLcXdjakRDUXdHOXJHUFVnbU15clNFSUFYTm9Od2pXb0FBaUdpd25rZ0VyaGw4Y2cwQk9wRi1XQ25LSTdTdHRHblhxUENtUldJ?oc=5",
+      "source": "Slate",
+      "published": "Tue, 02 Sep 2025 07:00:00 GMT",
+      "summary": "Family advice: I want my ex-wife to know I've changed. It might do more harm than good.  Slate",
+      "query": "\"co-parenting\" addiction recovery"
+    },
+    {
       "title": "Family lawyers urge reform as cohabitation consultation closes - Family Law publishers",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXRVTnJ5NXNGYjdPLW9FS0c2UEg4a19sVmdWREJyNmU4ZWxPSWJlT0VPSXFuWHo4VXpEaTMxMElTX2EwcjNEWGRUeHl3RUcxclFXVW42OEZZV2JCTURTdFhYUXMxd2dvRDdxS1o2eThTaC1FOFktUFFLR1I0Wnl1eUMzMGdVdnFsZVZENGNnLTFNUFc5c2owSElYZ2JBVUFLemNPdFFKV2ZPWFE?oc=5",
       "source": "Family Law publishers",
       "published": "Tue, 01 Sep 2026 07:00:00 GMT",
       "summary": "Family lawyers urge reform as cohabitation consultation closes  Family Law publishers",
       "query": "\"family law reform\""
+    },
+    {
+      "title": "Shapiro Administration’s Substance Use Disorder Treatment Locator Tool - Commonwealth of Pennsylvania (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHVIRlRsWkZlVVRMM3ZaaTFIMERVTU53T0JXS2xQSUVFSjhXSWZPdzc4Zk40NFR1OWdMdlRQMF9EWExtNWhTSnN5VW42eTQxeHFBS29kLVBKa0FQcGV4Y0ZTbEFRdnY2cTR3REE2S0VjeDU1VXZxd282cHYxc1plSGhwTWUwYU5ua3Z0dlpBYXZXS2JJcURBRHc0bXBHcDJaZTlxTzVHaVdGUQ?oc=5",
+      "source": "Commonwealth of Pennsylvania (.gov)",
+      "published": "Thu, 30 Jul 2026 07:00:00 GMT",
+      "summary": "Shapiro Administration’s Substance Use Disorder Treatment Locator Tool  Commonwealth of Pennsylvania (.gov)",
+      "query": "\"substance use disorder\" treatment OR policy"
     },
     {
       "title": "A state gave sheriffs 20% of its opioid settlement cash. We followed the money - STAT",
@@ -251,6 +259,22 @@
       "published": "Thu, 26 Nov 2026 08:00:00 GMT",
       "summary": "Bouayach Urges Family Law Reform to Keep Pace With Social Changes  Morocco World News",
       "query": "\"family law reform\""
+    },
+    {
+      "title": "Care for substance use disorder guide - American Medical Association | AMA",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2dEdktQNTM5YWNIRTlDN1lsdTZvbUtFYVBaNEgwaVFvVjltZ1Z4Y3Z1X05oNEZSdkZXUmg1OWRRLXFVa2NCQ0kyQjRXZ3h6aW9NX0ZIVjdaTVJLY1NEV2hVc3JEU2pWSVJUWjVqTUh0VElEWkx6UFRWUlltN01hYmNrQUZuYy1EYmhNLTNsbkpoVjVU?oc=5",
+      "source": "American Medical Association | AMA",
+      "published": "Thu, 24 Sep 2026 07:00:00 GMT",
+      "summary": "Care for substance use disorder guide  American Medical Association | AMA",
+      "query": "\"substance use disorder\" treatment OR policy"
+    },
+    {
+      "title": "Children Living with Parents Who Have a Substance Use Disorder - SAMHSA (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUkwWDhXZ21fcnlOUU44Q1ZFY2FVSGxSRFhaR2xDYW5wQzFTaUl1NTdUZFhkckxYWW9uOUJ5Snd3bUZXQmg4N1Y0NXhpbTBCc3Z6bDdFWlR6aFhkaVhxQlhUZEc5STMxaUQ0OWFUV3k1THlzQW1FT0RwYWR4cjhFTlJVbldRT0pT?oc=5",
+      "source": "SAMHSA (.gov)",
+      "published": "Thu, 24 Aug 2017 07:00:00 GMT",
+      "summary": "Children Living with Parents Who Have a Substance Use Disorder  SAMHSA (.gov)",
+      "query": "\"parental substance use\" child welfare"
     },
     {
       "title": "The opioid crisis hit Black communities hardest. The settlement money should reflect that. | Opinion - NJ.com",
@@ -293,35 +317,11 @@
       "query": "\"parental substance use\" child welfare"
     },
     {
-      "title": "Opioid Addiction Treatment Drug MCAM Begins Human Trials - Addiction Center",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zT0VpaWpyRHd4UllZOEwzd254Wnl5U1JsUDhXeUJESlpmYzg2NTFqWW05Mk40bkUybkk0Mkc0RVRBbC04azItTXNZVlZuVGFyRzZfdnFqTjdGSjlUamt5MHhUR2xpY0lKUUQxUU4zR2ZicWwwRWZxd0Nn?oc=5",
-      "source": "Addiction Center",
-      "published": "Thu, 17 Dec 2026 20:20:22 GMT",
-      "summary": "Opioid Addiction Treatment Drug MCAM Begins Human Trials  Addiction Center",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
-    },
-    {
-      "title": "New funding in place to help tackle drug and alcohol addiction - Open Access Government",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX1poUXJOS25RaW5QcVRIUjNuUkpQUjZRYjhtcUZxWGIxSnZXQnJHeS1RbEo0NVFzU1lzUk55TnZOVE9lMUVRVFppc0xPcW1weVJiZTN5N0J0ZmotZHR3MGpmZ0lKN3dsU3gtWFBMMm13Tk5JbEpHcldLZnJPZWpNNDRERHMyRWV1a3pOR3pmQkhfZHYwX1BkVzVaclhibjZPbVIxTmZ3eE9BRGc?oc=5",
-      "source": "Open Access Government",
-      "published": "Thu, 17 Dec 2026 10:50:48 GMT",
-      "summary": "New funding in place to help tackle drug and alcohol addiction  Open Access Government",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
-    },
-    {
-      "title": "Majority of Louisiana babies born to addicted mothers are sent home — by law - Shreveport Times",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORldpMXFYRy1IN212VWVnSEo5RFJQUE05Ty02X0VpYnRhenVqZFdsNkgtUE1odllBY0I3emtwWUJUVlRwbzRmNk9kYzhPOU9pWktDVnFUWW1JZ1cxZ0FHcmNETEs0QnRPUThrOUxzVXVfU2ViRFJxNzlFSDVmNk1DVzFaU052YnN0aEtKZE0yR2JLd1VOdGptaGo3M2JDdnlYSGMxQmtSV1pES0pRUjVVbE91alJVbjhDQmV6NEV2RUJZWU1U?oc=5",
-      "source": "Shreveport Times",
-      "published": "Thu, 15 Feb 2018 08:00:00 GMT",
-      "summary": "Majority of Louisiana babies born to addicted mothers are sent home — by law  Shreveport Times",
-      "query": "\"child welfare\" \"substance exposed newborn\""
-    },
-    {
-      "title": "From opioid settlement transparency to banking deserts, think tank founder talks policy issues in N.M. - Santa Fe New Mexican",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOLWZmdXFsdjkxZG9TVGs1ejFrU0VZY0ZNcm54Qk1XRTl6QXV2YzRGdGdVdUFTLXpGeTI5LWdCRzVtZWV2QmdHWGYxY0VmQXZWS3NCa2RjeVVUd01uQ25VQU01eHZXa0NiY1Y1Q1pIbWRYdEljQldRR2cyOUFvOFY4TjR3X1RRc2hxUEVQZFpsTlNaLUNud0lIWnV2M0hGRWQyeHNicndpb2NmLW81YkZ4R0R4b0ZDUEQwVl82c0tBWkY4UVlZWFdVTENCRUE0Vk1TcHUwaXk5clY0SlAxcU9LdmtzdS1CZHRiQ2c3RVdoSy1PQjEzWjN4YzRYejJhVm45YlliUmt1a3lrMVpUWGpwRFQ2UmFTRmNxYklrd2tTN185cUxFMUE?oc=5",
-      "source": "Santa Fe New Mexican",
-      "published": "Thu, 13 Aug 2026 07:00:00 GMT",
-      "summary": "From opioid settlement transparency to banking deserts, think tank founder talks policy issues in N.M.  Santa Fe New Mexican",
+      "title": "First Nations people in Ontario disproportionately affected by opioid crisis, new report shows - Chiefs of Ontario",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYzQ4cDR5aDJSRjJkMVB4TzRCVjZ0VmdVUnZVOERobXdtRENXcWxpSUd1cEJ4RkRXb0toSFlvRGtGUXBMTzFSSEZjbnd4TThscW14aEgwOWdzcHJabjZDWVpod0RSbmN5SnRZdDh5VExzUUlrNHFGOTdaakwxTXdSVW82S2RycnBON004MGdOd1BZMENycW1KMGlhcnFka0VoVW52VTVmendibjJpWmlmdTBnU3pFOGFYN0l4eFlrQ0FQdw?oc=5",
+      "source": "Chiefs of Ontario",
+      "published": "Thu, 17 Dec 2026 23:58:52 GMT",
+      "summary": "First Nations people in Ontario disproportionately affected by opioid crisis, new report shows  Chiefs of Ontario",
       "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
     }
   ]

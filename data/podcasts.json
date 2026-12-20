@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:24:19.642938+00:00",
+  "generated_at": "2026-12-20T16:39:21.597992+00:00",
   "label": "Podcasts",
   "count": 23,
   "errors": [],
@@ -21,19 +21,19 @@
       "query": "addiction recovery"
     },
     {
-      "title": "Let's Talk Addiction & Recovery",
-      "artist": "Hazelden Betty Ford Foundation Presents Let's Talk Addiction and Recovery w",
-      "link": "https://podcasts.apple.com/us/podcast/lets-talk-addiction-recovery/id1396520088?uo=4",
-      "feed_url": "https://rss.libsyn.com/shows/118778/destinations/686681.xml",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/36/ec/08/36ec0858-68e9-01a0-2a8b-d4a6b4b9c3b5/mza_2098560167128349556.jpg/100x100bb.jpg",
-      "query": "addiction recovery"
-    },
-    {
       "title": "From Sobriety To Recovery: An Addiction Recovery Podcast",
       "artist": "Jesse Mogle",
       "link": "https://podcasts.apple.com/us/podcast/from-sobriety-to-recovery-an-addiction-recovery-podcast/id1448326367?uo=4",
       "feed_url": "https://feed.podbean.com/fromsobrietytorecovery/feed.xml",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/dc/9a/76/dc9a7604-0119-08d7-982e-29ce8e1d512b/mza_4549442706731018943.png/100x100bb.jpg",
+      "query": "addiction recovery"
+    },
+    {
+      "title": "Let's Talk Addiction & Recovery",
+      "artist": "Hazelden Betty Ford Foundation Presents Let's Talk Addiction and Recovery w",
+      "link": "https://podcasts.apple.com/us/podcast/lets-talk-addiction-recovery/id1396520088?uo=4",
+      "feed_url": "https://rss.libsyn.com/shows/118778/destinations/686681.xml",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/36/ec/08/36ec0858-68e9-01a0-2a8b-d4a6b4b9c3b5/mza_2098560167128349556.jpg/100x100bb.jpg",
       "query": "addiction recovery"
     },
     {
@@ -61,6 +61,14 @@
       "query": "family law"
     },
     {
+      "title": "Family Law Talk",
+      "artist": "Stange Law Firm",
+      "link": "https://podcasts.apple.com/us/podcast/family-law-talk/id683907696?uo=4",
+      "feed_url": "https://www.spreaker.com/show/6410781/episodes/feed",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9f/a8/f5/9fa8f550-1dae-f769-5d9a-ae8dad8b4f87/mza_13440303917454309619.jpg/100x100bb.jpg",
+      "query": "family law"
+    },
+    {
       "title": "Donuts & Divorce: A Family Law Podcast",
       "artist": "Dorothy O'Neil",
       "link": "https://podcasts.apple.com/us/podcast/donuts-divorce-a-family-law-podcast/id1683698106?uo=4",
@@ -85,19 +93,11 @@
       "query": "family law"
     },
     {
-      "title": "Family Law Talk",
-      "artist": "Stange Law Firm",
-      "link": "https://podcasts.apple.com/us/podcast/family-law-talk/id683907696?uo=4",
-      "feed_url": "https://www.spreaker.com/show/6410781/episodes/feed",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9f/a8/f5/9fa8f550-1dae-f769-5d9a-ae8dad8b4f87/mza_13440303917454309619.jpg/100x100bb.jpg",
-      "query": "family law"
-    },
-    {
-      "title": "The Family Law Podcast",
-      "artist": "Pump Court Chambers",
-      "link": "https://podcasts.apple.com/us/podcast/the-family-law-podcast/id1522264253?uo=4",
-      "feed_url": "https://feeds.acast.com/public/shows/5ef09612aec0805c39660f73",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/34/b1/f3/34b1f3a4-d7aa-01cf-538a-e39b87ba70e7/mza_13671130138539944864.jpeg/100x100bb.jpg",
+      "title": "Talking Family Law - The Resolution Podcast",
+      "artist": "Resolution",
+      "link": "https://podcasts.apple.com/us/podcast/talking-family-law-the-resolution-podcast/id1564734050?uo=4",
+      "feed_url": "https://feeds.transistor.fm/the-resolution-podcast",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0a/78/b4/0a78b498-95f4-ff0c-c29e-56718a12e68a/mza_9313627939577156557.jpg/100x100bb.jpg",
       "query": "family law"
     },
     {
@@ -141,6 +141,14 @@
       "query": "child custody"
     },
     {
+      "title": "FDNY Pro",
+      "artist": "FDNY Foundation",
+      "link": "https://podcasts.apple.com/us/podcast/fdny-pro/id1104535262?uo=4",
+      "feed_url": "https://feeds.transistor.fm/fdny-pro",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2e/78/fc/2e78fc92-a4cc-9efb-d073-eea8c22449fe/mza_92931718456230252.jpg/100x100bb.jpg",
+      "query": "substance abuse counseling"
+    },
+    {
       "title": "Jess’s SobrieTea",
       "artist": "Jess’s SobrieTea",
       "link": "https://podcasts.apple.com/us/podcast/jesss-sobrietea/id1523350669?uo=4",
@@ -178,14 +186,6 @@
       "link": "https://podcasts.apple.com/us/podcast/the-professional-podcast-network/id1700165465?uo=4",
       "feed_url": "https://feeds.simplecast.com/sAlLVUh8",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/12/fc/59/12fc595b-3bd1-e9cd-e4fe-6de2cb9a7417/mza_12709084191825637590.jpg/100x100bb.jpg",
-      "query": "substance abuse counseling"
-    },
-    {
-      "title": "Careers Are Weird",
-      "artist": "Aindrea Sewell",
-      "link": "https://podcasts.apple.com/us/podcast/careers-are-weird/id1745874418?uo=4",
-      "feed_url": "https://anchor.fm/s/f007d424/podcast/rss",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/88/db/8c88db45-66d8-5765-6ba5-3c2da24157d7/mza_11581903642566249672.jpg/100x100bb.jpg",
       "query": "substance abuse counseling"
     }
   ]
