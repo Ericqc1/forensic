@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:38:28.715935+00:00",
+  "generated_at": "2026-12-21T20:40:36.927119+00:00",
   "label": "Peer-Reviewed Research",
   "count": 40,
   "errors": [],
@@ -27,6 +27,14 @@
       "authors": "Quast T, Bright M, Lofwall MR et al.",
       "published": "2027 Jan",
       "query": "parental addiction child welfare outcomes"
+    },
+    {
+      "title": "Jail diversion programs for justice-involved individuals with mental illness or substance use disorders: a scoping review.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43218744/",
+      "journal": "Health & justice",
+      "authors": "Haykal M, SampathKumar K, Alobaidi A et al.",
+      "published": "2026 Sep 30",
+      "query": "family drug treatment court effectiveness"
     },
     {
       "title": "Protective factors, coping mechanisms and social engagement associated with current substance use among adolescents from 108 schools in India: a multicentre cross-sectional study.",
@@ -139,14 +147,6 @@
       "authors": "Sharma A, Mita C, Dozier K et al.",
       "published": "2026 Jul",
       "query": "substance use disorder relapse family dynamics"
-    },
-    {
-      "title": "Reno-protective effects of statins among patients with chronic kidney disease in Hong Kong: a target trial emulation.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/41732195/",
-      "journal": "EClinicalMedicine",
-      "authors": "Ting Wong ZC, Tak Cheng FW, Mak IL et al.",
-      "published": "2026 Feb",
-      "query": "family drug treatment court effectiveness"
     },
     {
       "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023.",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:38:18.482519+00:00",
+  "generated_at": "2026-12-21T20:40:27.233937+00:00",
   "label": "News",
   "count": 40,
   "errors": [],
@@ -27,6 +27,14 @@
       "published": "Wed, 20 May 2026 07:00:00 GMT",
       "summary": "ACLU, New Mexico lawmakers petition state Supreme Court to block infant-removal policy  Source New Mexico",
       "query": "\"child welfare\" \"substance exposed newborn\""
+    },
+    {
+      "title": "Substance Abuse Treatment Facility Officials Investigating Death of Incarcerated Person as a Homicide - California Department of Corrections and Rehabilitation (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeUt3NEQ2aUZSU1BURFVUR25DMjR6OUpLSHlRbG9KVUNIeHNRejdwa3g5NjFST0R3dThUeThTY2JMN1NsZ0FXSUVUVmV3UEpZZGcwVFZNVTNiX25FYkxaRm9iSkJtTEkwZEViZ3RvbUhLLXBWQlpSOVhpNGxHaTNpenJydDA3cGFUS0w3V1lQdEJPYkFCSUtOVV95V0c0NnlmbFNwcGZzUWhiMUxnZFpWQzNEWTcyY0VobXVTRGRlbUVGc1VMekdpNkd2NEsxQjgzN1pXei1HV2pIQQ?oc=5",
+      "source": "California Department of Corrections and Rehabilitation (.gov)",
+      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "summary": "Substance Abuse Treatment Facility Officials Investigating Death of Incarcerated Person as a Homicide  California Department of Corrections and Rehabilitation (.gov)",
+      "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
     },
     {
       "title": "National Study Highlights How State Policies and Child Welfare Reforms Shape Maternal Health and Substance Use Outcomes - Johns Hopkins Bloomberg School of Public Health",
@@ -61,14 +69,6 @@
       "query": "\"co-parenting\" addiction recovery"
     },
     {
-      "title": "What’s the latest on 7-OH and kratom availability and addiction care? - Michigan Medicine",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnNiOENvb1BfekxlSG1VSXBNTU92aWFaQUp0MlpmR19ZSUVQUWtTNk04Sk5SQlZYZmVYeGZuVFM5QlF1WjZ1REkwaDVnZEhTc09UOWduVV9BNHc3VFg3MnJOck4wNVU5cmlxZU13Y055YVlXWEpqQVZTNlBWN3g3NHRxMGpXanhFWFpmd2U0czJjY1M5WEVJdVFjWmxxS0d6ck5WZUdHZw?oc=5",
-      "source": "Michigan Medicine",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "summary": "What’s the latest on 7-OH and kratom availability and addiction care?  Michigan Medicine",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
-    },
-    {
       "title": "New program aims to give ‘hope’ to addiction recovering parents - Local 3 News",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcUlobkJHdGctMnpJRkg5VHAyNTZMTGZVQ3ZoNjZ4bHdZUEg3RkxNbVlReXZkNFpQVFVvanZxYzhaWkN0Y2VyMnVKbW81bmFzbF95djVPdVN4VUV5UFZUUi1tckc1Z3JFWmRxZGV5akV4UmtXb0xvNUJNejVzdnJDVWR2UmhDTmFQYXBLUGMzVHNhYTQySy0yY3hVeUdWaHJ4TWozNjJIS0N2MkRSajk1N3VManQ2Tnhnckh4S1AtcHFrX3pDNC1BczJXdUdBRV9sSTFoRU5RbkhUMk9mbEp1dmxFWQ?oc=5",
       "source": "Local 3 News",
@@ -98,14 +98,6 @@
       "source": "The Imprint",
       "published": "Tue, 28 Jul 2026 07:00:00 GMT",
       "summary": "Georgia Child Welfare Director Testifies in School Shooting Case  The Imprint",
-      "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
-    },
-    {
-      "title": "Pennsylvania Superior Court upholds termination of Blair County mother’s custody rights - Altoona Mirror",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM0E3eHQxQlNJd2QtZkN6YTlRZHA2cFJRUXNkX21LS0tMOHQzckxUbjdPSERWMjdOdjRYcXhJclFSazlNVjBpWERwSlMtbUxORjB0ZWRYNnZ3X09ZcF9xS0dJN2FhbHAzZzhmUFYzR2p6WktEY2pqTTRXRXJORnQ5eHBrZzFBZlVHQ3pxU2NLYU9KMDVUTTNNc2NoRFhabWNuTEFOZjhZdUZ1eGdLV0Jqc0tnTHhmQXlXSmVNb3VXeHNiV3NYOUNBTzZpSHF0YVZ6R1h5X3FhaU8?oc=5",
-      "source": "Altoona Mirror",
-      "published": "Tue, 27 Jan 2026 08:00:00 GMT",
-      "summary": "Pennsylvania Superior Court upholds termination of Blair County mother’s custody rights  Altoona Mirror",
       "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
     },
     {
@@ -165,14 +157,6 @@
       "query": "\"family law reform\""
     },
     {
-      "title": "Durham County Relaunches Family Treatment Court - Hoodline",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRzdqY0lETG5ycl96X2hoTUlWd0FBbHBnb0U3NGJDcnFlM0VSRTNKUHZuc1lnLWh4ZF9sZnJPRUhmN1B4S2ZaOTVReGE2OGpzb2JXMi1iV2ZMVXVjTWVBbFItNmk4cEVBWU1scHhRS0I3aHNmdGlJU1FvblBuTXVEQklrT3dpdmtWWVoxMlM5aDY?oc=5",
-      "source": "Hoodline",
-      "published": "Tue, 08 Dec 2026 15:33:41 GMT",
-      "summary": "Durham County Relaunches Family Treatment Court  Hoodline",
-      "query": "\"family drug court\" OR \"family treatment court\""
-    },
-    {
       "title": "Open Online Curriculum in Substance Use Disorder Treatment - Medscape",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODFFNHVFR3VydW0yM29uaUVzRzV1NTZLU3FXZUR0bU9PRzA0Y0RMZ0lpQWJjeXZHQ0tfY3g2aWw3N09sRldvSG16dWdBN3hQMkZ4dWtlVDNhTFY4RzlCd3Vxa0tIMmFKbExlVUExM3pqc1l2TjI0M2xBU2RZWEliM0lJa19EekY3LUxIdjhmSE02WlRHZ3JVaTUtWHVWSVhicVl3VkFLWFRYM1c4?oc=5",
       "source": "Medscape",
@@ -181,12 +165,12 @@
       "query": "\"substance use disorder\" treatment OR policy"
     },
     {
-      "title": "Incarcerated Wisconsinites describe the impact of opioid addiction treatment behind bars - Wisconsin Examiner",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV1FDMHk2d09Lbk8ybnkwb0lYZUhYbmlwbzdYY0kwUUNXQmRJamt3SndnY2dkYW52MWYxZlZxNnI0N1d2cGJhM3hzZ01RSThndXE3b3hLU1ZKQi1iZ2VWQzZTZFl4V0w2YnRZTjZQNmZPeHVfbW4xdEdkN1JaWjYwNTNTUXVSQWlZcEl2STc3LW9naGV2WE1WOHA4V0dJMG5fc3JqMmFxbHUzcDB2VzhmNmFCN1NFTWtkRlpWLU4tTVlWV213QjhiLXh3?oc=5",
-      "source": "Wisconsin Examiner",
+      "title": "Durham County Relaunches Family Treatment Court - Hoodline",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRzdqY0lETG5ycl96X2hoTUlWd0FBbHBnb0U3NGJDcnFlM0VSRTNKUHZuc1lnLWh4ZF9sZnJPRUhmN1B4S2ZaOTVReGE2OGpzb2JXMi1iV2ZMVXVjTWVBbFItNmk4cEVBWU1scHhRS0I3aHNmdGlJU1FvblBuTXVEQklrT3dpdmtWWVoxMlM5aDY?oc=5",
+      "source": "Hoodline",
       "published": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "summary": "Incarcerated Wisconsinites describe the impact of opioid addiction treatment behind bars  Wisconsin Examiner",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
+      "summary": "Durham County Relaunches Family Treatment Court  Hoodline",
+      "query": "\"family drug court\" OR \"family treatment court\""
     },
     {
       "title": "The Most Powerful Force for Family Court Reform Might Be Law School - insightintoacademia.com",
@@ -221,6 +205,14 @@
       "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
     },
     {
+      "title": "Millions of U.S. kids live with parents with substance use disorders - NIH (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU1dHOUlVNEQtUE5HU0xVcUcwOC1hOUhVbmtaTmctbnk1T2NuZm5DdC1obUM5dlJpM1NQUlZsdHVOb3dLaWJpNnI2TklUa1dURkdBeGgyUEE4WHdVX3lFN3JOWGEzWjh4U04yTlFScEdsNWFxOTNtc1RiYUtNSWpCUURRQkltNnBlUEltVUMzVjV0enZGNDFuM1NISkQ5Y2c2Z0FZM1BYeTh1UQ?oc=5",
+      "source": "NIH (.gov)",
+      "published": "Tue, 03 Jun 2025 07:00:00 GMT",
+      "summary": "Millions of U.S. kids live with parents with substance use disorders  NIH (.gov)",
+      "query": "\"parental substance use\" child welfare"
+    },
+    {
       "title": "Family advice: I want my ex-wife to know I've changed. It might do more harm than good. - Slate",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUERXelJITy1WbklITWRRRlB3MERhU1paYWRIVTN2bEQ5WkNNVmdiZXBDQ25xZ1pCMHJ6NG1xUGhuNWlLcXdjakRDUXdHOXJHUFVnbU15clNFSUFYTm9Od2pXb0FBaUdpd25rZ0VyaGw4Y2cwQk9wRi1XQ25LSTdTdHRHblhxUENtUldJ?oc=5",
       "source": "Slate",
@@ -237,14 +229,6 @@
       "query": "\"family law reform\""
     },
     {
-      "title": "Shapiro Administration’s Substance Use Disorder Treatment Locator Tool - Commonwealth of Pennsylvania (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHVIRlRsWkZlVVRMM3ZaaTFIMERVTU53T0JXS2xQSUVFSjhXSWZPdzc4Zk40NFR1OWdMdlRQMF9EWExtNWhTSnN5VW42eTQxeHFBS29kLVBKa0FQcGV4Y0ZTbEFRdnY2cTR3REE2S0VjeDU1VXZxd282cHYxc1plSGhwTWUwYU5ua3Z0dlpBYXZXS2JJcURBRHc0bXBHcDJaZTlxTzVHaVdGUQ?oc=5",
-      "source": "Commonwealth of Pennsylvania (.gov)",
-      "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-      "summary": "Shapiro Administration’s Substance Use Disorder Treatment Locator Tool  Commonwealth of Pennsylvania (.gov)",
-      "query": "\"substance use disorder\" treatment OR policy"
-    },
-    {
       "title": "A state gave sheriffs 20% of its opioid settlement cash. We followed the money - STAT",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTnRuNF9PMWd0MUZLMTZza1gtamJ4VUhLM1NwWTlLX2p4ZzF3ZFJad1hDYkVBTElwNGgteUZ3VTZDWi02RFZiZ1VqUEpGLWQtc3pfQTg4N2hnaWdXTTRFSmRIQXBUVXIzWmtmR3lrS0N1eDg5V3RZTGNScDhQN3BiV2NzdVozRENfcWJjRDFOMTdkQXR0VkowM3JzaVd3ZmlxUU1Fa0dnUS1wajc3eGJDYVJXVFh5Qkpw?oc=5",
       "source": "STAT",
@@ -259,30 +243,6 @@
       "published": "Thu, 26 Nov 2026 08:00:00 GMT",
       "summary": "Bouayach Urges Family Law Reform to Keep Pace With Social Changes  Morocco World News",
       "query": "\"family law reform\""
-    },
-    {
-      "title": "Care for substance use disorder guide - American Medical Association | AMA",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2dEdktQNTM5YWNIRTlDN1lsdTZvbUtFYVBaNEgwaVFvVjltZ1Z4Y3Z1X05oNEZSdkZXUmg1OWRRLXFVa2NCQ0kyQjRXZ3h6aW9NX0ZIVjdaTVJLY1NEV2hVc3JEU2pWSVJUWjVqTUh0VElEWkx6UFRWUlltN01hYmNrQUZuYy1EYmhNLTNsbkpoVjVU?oc=5",
-      "source": "American Medical Association | AMA",
-      "published": "Thu, 24 Sep 2026 07:00:00 GMT",
-      "summary": "Care for substance use disorder guide  American Medical Association | AMA",
-      "query": "\"substance use disorder\" treatment OR policy"
-    },
-    {
-      "title": "Children Living with Parents Who Have a Substance Use Disorder - SAMHSA (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUkwWDhXZ21fcnlOUU44Q1ZFY2FVSGxSRFhaR2xDYW5wQzFTaUl1NTdUZFhkckxYWW9uOUJ5Snd3bUZXQmg4N1Y0NXhpbTBCc3Z6bDdFWlR6aFhkaVhxQlhUZEc5STMxaUQ0OWFUV3k1THlzQW1FT0RwYWR4cjhFTlJVbldRT0pT?oc=5",
-      "source": "SAMHSA (.gov)",
-      "published": "Thu, 24 Aug 2017 07:00:00 GMT",
-      "summary": "Children Living with Parents Who Have a Substance Use Disorder  SAMHSA (.gov)",
-      "query": "\"parental substance use\" child welfare"
-    },
-    {
-      "title": "The opioid crisis hit Black communities hardest. The settlement money should reflect that. | Opinion - NJ.com",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWWFfcXA5c0I3aGJRaVV6SkhTZmUzYS1lMThkSGozUFdkZEFjS2t3VF9xOFQ4TEk0ZlF5U3BiOHd2Y1UzclFjWThpN1puOENXRjFwTmpLLTA2QVFwQUozcU9DMmplbEdEb2hkQkNPOE9fZF9Hb1BFSmNGQjdBUndFcHhXb0s5cGlueWY3T0x6clVfZHh6Y2dlOUVrNThEQlA0NUhYekM2a1pGZUFrSGgwVjZZbUpnUUY2aFdybXJGTnA1S1NtOFRDemdDbnFrSW5O?oc=5",
-      "source": "NJ.com",
-      "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-      "summary": "The opioid crisis hit Black communities hardest. The settlement money should reflect that. | Opinion  NJ.com",
-      "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
     },
     {
       "title": "ACLU, lawmakers petition to block CYFD strategy for drug-exposed babies - Searchlight New Mexico",
@@ -323,6 +283,46 @@
       "published": "Thu, 17 Dec 2026 23:58:52 GMT",
       "summary": "First Nations people in Ontario disproportionately affected by opioid crisis, new report shows  Chiefs of Ontario",
       "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
+    },
+    {
+      "title": "Opioid Addiction Treatment Drug MCAM Begins Human Trials - Addiction Center",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zT0VpaWpyRHd4UllZOEwzd254Wnl5U1JsUDhXeUJESlpmYzg2NTFqWW05Mk40bkUybkk0Mkc0RVRBbC04azItTXNZVlZuVGFyRzZfdnFqTjdGSjlUamt5MHhUR2xpY0lKUUQxUU4zR2ZicWwwRWZxd0Nn?oc=5",
+      "source": "Addiction Center",
+      "published": "Thu, 17 Dec 2026 20:20:22 GMT",
+      "summary": "Opioid Addiction Treatment Drug MCAM Begins Human Trials  Addiction Center",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
+    },
+    {
+      "title": "Majority of Louisiana babies born to addicted mothers are sent home — by law - Shreveport Times",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORldpMXFYRy1IN212VWVnSEo5RFJQUE05Ty02X0VpYnRhenVqZFdsNkgtUE1odllBY0I3emtwWUJUVlRwbzRmNk9kYzhPOU9pWktDVnFUWW1JZ1cxZ0FHcmNETEs0QnRPUThrOUxzVXVfU2ViRFJxNzlFSDVmNk1DVzFaU052YnN0aEtKZE0yR2JLd1VOdGptaGo3M2JDdnlYSGMxQmtSV1pES0pRUjVVbE91alJVbjhDQmV6NEV2RUJZWU1U?oc=5",
+      "source": "Shreveport Times",
+      "published": "Thu, 15 Feb 2018 08:00:00 GMT",
+      "summary": "Majority of Louisiana babies born to addicted mothers are sent home — by law  Shreveport Times",
+      "query": "\"child welfare\" \"substance exposed newborn\""
+    },
+    {
+      "title": "African Rights Advocates Coordinate Response to Family Law Backlash - Inter Press Service",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmtmaDBsY2pzbG5yaUNmaGZzRE9tVGV6TFh4UTBteWUxZjU0amdKdWpweFJpNTQ2ZnNURE1nOXo5ZkFDa0Vkb0dLZGs2UzZqd0Z4NVdSNmNrSjR0Njl5RkNRLU9LZmFUc1lFS2pOdjBkZmNxMm11bXRnSGJfbjBTVXVzQnhBN2c3OUo2amZpWHRkX2VLZlVrODBKUTdLRmJNSkE?oc=5",
+      "source": "Inter Press Service",
+      "published": "Thu, 13 Aug 2026 07:00:00 GMT",
+      "summary": "African Rights Advocates Coordinate Response to Family Law Backlash  Inter Press Service",
+      "query": "\"family law reform\""
+    },
+    {
+      "title": "Aimed at Reunifying Families, Family Treatment Court Coming to Eastern Panhandle - The Panhandle News Network",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcXktd1FnRkhyalpfM0dxV1FxS3k4WkJpN3h6bjRHTE95b0o5b3FRdkFLYm9CNTdLOEZMbDFENWQ4SlZhZEFZdDBmOGlyaUhyRWFWZlJ0QzlRZGtwbGczaVQ1aWlXWEhVV2FyUExKakFwVUd4SnpiZEFwd1V0YTlOQkE2cU5Wb2c4ZlRweHllelhheWVPa0hmYXh6T2M4SXh3SUVWYUpxVklSV1pMbU16SXNDcVExZmdUaGdLYVZmSHE4Zw?oc=5",
+      "source": "The Panhandle News Network",
+      "published": "Thu, 10 Dec 2026 20:23:43 GMT",
+      "summary": "Aimed at Reunifying Families, Family Treatment Court Coming to Eastern Panhandle  The Panhandle News Network",
+      "query": "\"family drug court\" OR \"family treatment court\""
+    },
+    {
+      "title": "Family Treatment Court arrives in Eastern Panhandle with goal of reunifying families - WV MetroNews",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTTBhZHJrYnlUTnVUN2FLbkg2VkdWazhMTmtrVVp5QXc4X2RsWXgtNHhEcEJLWEoyMlUwZjU3aVNSaHZ3SmJGb0xLakZHcVF1Z2w0aE0zeDZNYUQ0R2JVSnFnRUVrVTRtMEROLVlSaE1JOThTZXJYcFFETzJ1YVd5a3BsOTNCMUJHT0k2YjJmbGdDZ0RWV2NIRlhFN2x2ckxrNzlYbHdYcFhQek9MTV9iSHBqcTJESURhTkVCRg?oc=5",
+      "source": "WV MetroNews",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "summary": "Family Treatment Court arrives in Eastern Panhandle with goal of reunifying families  WV MetroNews",
+      "query": "\"family drug court\" OR \"family treatment court\""
     }
   ]
 }
