@@ -1,25 +1,9 @@
 {
-  "generated_at": "2026-12-22T18:41:55.169226+00:00",
+  "generated_at": "2026-12-23T18:36:16.062046+00:00",
   "label": "Podcasts",
-  "count": 24,
+  "count": 23,
   "errors": [],
   "items": [
-    {
-      "title": "Let's Talk Addiction & Recovery",
-      "artist": "Hazelden Betty Ford Foundation Presents Let's Talk Addiction and Recovery w",
-      "link": "https://podcasts.apple.com/us/podcast/lets-talk-addiction-recovery/id1396520088?uo=4",
-      "feed_url": "https://rss.libsyn.com/shows/118778/destinations/686681.xml",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/36/ec/08/36ec0858-68e9-01a0-2a8b-d4a6b4b9c3b5/mza_2098560167128349556.jpg/100x100bb.jpg",
-      "query": "addiction recovery"
-    },
-    {
-      "title": "SOBRIETY CHECKPOINT - Sober Living, Sobriety, Addiction Recovery, Emotional Sobriety, Alcohol Free",
-      "artist": "Felicia Hermle",
-      "link": "https://podcasts.apple.com/us/podcast/sobriety-checkpoint-sober-living-sobriety-addiction/id1681319712?uo=4",
-      "feed_url": "https://feed.podbean.com/sobrietycheckpoint/feed.xml",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/65/13/c9/6513c920-a516-46e7-0cc3-f2044436699a/mza_6431948754852735586.jpg/100x100bb.jpg",
-      "query": "addiction recovery"
-    },
     {
       "title": "Recoverycast: Mental Health & Addiction Recovery Stories",
       "artist": "Recovery.com",
@@ -29,11 +13,11 @@
       "query": "addiction recovery"
     },
     {
-      "title": "Addiction Recovery",
-      "artist": "Steven T. Ginsburg",
-      "link": "https://podcasts.apple.com/us/podcast/addiction-recovery/id1715978470?uo=4",
-      "feed_url": "https://rss.buzzsprout.com/2264723.rss",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1f/4b/55/1f4b553e-02a2-d3e4-933b-a48cbd64fc14/mza_17421580730795470854.jpg/100x100bb.jpg",
+      "title": "Let's Talk Addiction & Recovery",
+      "artist": "Hazelden Betty Ford Foundation Presents Let's Talk Addiction and Recovery w",
+      "link": "https://podcasts.apple.com/us/podcast/lets-talk-addiction-recovery/id1396520088?uo=4",
+      "feed_url": "https://rss.libsyn.com/shows/118778/destinations/686681.xml",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/36/ec/08/36ec0858-68e9-01a0-2a8b-d4a6b4b9c3b5/mza_2098560167128349556.jpg/100x100bb.jpg",
       "query": "addiction recovery"
     },
     {
@@ -45,11 +29,27 @@
       "query": "addiction recovery"
     },
     {
+      "title": "SOBRIETY CHECKPOINT - Sober Living, Sobriety, Addiction Recovery, Emotional Sobriety, Alcohol Free",
+      "artist": "Felicia Hermle",
+      "link": "https://podcasts.apple.com/us/podcast/sobriety-checkpoint-sober-living-sobriety-addiction/id1681319712?uo=4",
+      "feed_url": "https://feed.podbean.com/sobrietycheckpoint/feed.xml",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/65/13/c9/6513c920-a516-46e7-0cc3-f2044436699a/mza_6431948754852735586.jpg/100x100bb.jpg",
+      "query": "addiction recovery"
+    },
+    {
       "title": "From Sobriety To Recovery: An Addiction Recovery Podcast",
       "artist": "Jesse Mogle",
       "link": "https://podcasts.apple.com/us/podcast/from-sobriety-to-recovery-an-addiction-recovery-podcast/id1448326367?uo=4",
       "feed_url": "https://feed.podbean.com/fromsobrietytorecovery/feed.xml",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/dc/9a/76/dc9a7604-0119-08d7-982e-29ce8e1d512b/mza_4549442706731018943.png/100x100bb.jpg",
+      "query": "addiction recovery"
+    },
+    {
+      "title": "Addiction Recovery",
+      "artist": "Steven T. Ginsburg",
+      "link": "https://podcasts.apple.com/us/podcast/addiction-recovery/id1715978470?uo=4",
+      "feed_url": "https://rss.buzzsprout.com/2264723.rss",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1f/4b/55/1f4b553e-02a2-d3e4-933b-a48cbd64fc14/mza_17421580730795470854.jpg/100x100bb.jpg",
       "query": "addiction recovery"
     },
     {
@@ -125,14 +125,6 @@
       "query": "child custody"
     },
     {
-      "title": "Divorce and Child Custody Discussion with Attorney Brian A. Victor",
-      "artist": "Brian A. Victor, Esq.",
-      "link": "https://podcasts.apple.com/us/podcast/divorce-and-child-custody-discussion-with-attorney/id1402122394?uo=4",
-      "feed_url": "https://rss.buzzsprout.com/182093.rss",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/00/d0/6e/00d06eed-d831-6174-8b9a-2ec6f282be3d/mza_4166526725310324323.jpg/100x100bb.jpg",
-      "query": "child custody"
-    },
-    {
       "title": "Florida Divorce Lawyer Podcast | Child Custody, Alimony & Mediation in Florida",
       "artist": "Attorney Jonathan Jacobs",
       "link": "https://podcasts.apple.com/us/podcast/florida-divorce-lawyer-podcast-child-custody-alimony/id1767414370?uo=4",
@@ -141,11 +133,11 @@
       "query": "child custody"
     },
     {
-      "title": "Divorce Team Radio - Your Source for Divorce and Family Law Matters",
-      "artist": "Leh Meriwether & Todd Orston, Divorce Lawyers who hate divorce",
-      "link": "https://podcasts.apple.com/us/podcast/divorce-team-radio-your-source-for-divorce-and-family/id1276537655?uo=4",
-      "feed_url": "https://rss.libsyn.com/shows/104081/destinations/556338.xml",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/f9/34/49f9340b-19d2-e90f-9b50-06ccc0b991e3/mza_13262820700720438437.jpg/100x100bb.jpg",
+      "title": "Divorce and Child Custody Discussion with Attorney Brian A. Victor",
+      "artist": "Brian A. Victor, Esq.",
+      "link": "https://podcasts.apple.com/us/podcast/divorce-and-child-custody-discussion-with-attorney/id1402122394?uo=4",
+      "feed_url": "https://rss.buzzsprout.com/182093.rss",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/00/d0/6e/00d06eed-d831-6174-8b9a-2ec6f282be3d/mza_4166526725310324323.jpg/100x100bb.jpg",
       "query": "child custody"
     },
     {
@@ -154,6 +146,14 @@
       "link": "https://podcasts.apple.com/us/podcast/fdny-pro/id1104535262?uo=4",
       "feed_url": "https://feeds.transistor.fm/fdny-pro",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2e/78/fc/2e78fc92-a4cc-9efb-d073-eea8c22449fe/mza_92931718456230252.jpg/100x100bb.jpg",
+      "query": "substance abuse counseling"
+    },
+    {
+      "title": "Core IM | Internal Medicine Podcast",
+      "artist": "Core IM Team",
+      "link": "https://podcasts.apple.com/us/podcast/core-im-internal-medicine-podcast/id1297791208?uo=4",
+      "feed_url": "https://feeds.redcircle.com/2c03e755-c428-4b8e-9150-95ef1ed2492b",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/26/62/fe/2662feb4-1e48-c4f3-4658-aebc31b80f0e/mza_12417740052598745487.jpg/100x100bb.jpg",
       "query": "substance abuse counseling"
     },
     {
@@ -186,14 +186,6 @@
       "link": "https://podcasts.apple.com/us/podcast/meritain-health-in-the-booth/id1573632495?uo=4",
       "feed_url": "https://rss.buzzsprout.com/735377.rss",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/37/c2/df/37c2df0d-bf1f-b352-65df-930250dd5e26/mza_18040290022582923936.jpg/100x100bb.jpg",
-      "query": "substance abuse counseling"
-    },
-    {
-      "title": "The Professional Podcast Network",
-      "artist": "The Professional Podcast Network",
-      "link": "https://podcasts.apple.com/us/podcast/the-professional-podcast-network/id1700165465?uo=4",
-      "feed_url": "https://feeds.simplecast.com/sAlLVUh8",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/12/fc/59/12fc595b-3bd1-e9cd-e4fe-6de2cb9a7417/mza_12709084191825637590.jpg/100x100bb.jpg",
       "query": "substance abuse counseling"
     }
   ]
