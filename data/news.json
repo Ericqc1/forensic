@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:41:14.405521+00:00",
+  "generated_at": "2026-12-28T21:52:58.100702+00:00",
   "label": "News",
   "count": 40,
   "errors": [],
@@ -19,6 +19,14 @@
       "published": "Wed, 26 Apr 2017 07:00:00 GMT",
       "summary": "Pregnant Women, Newborns on Front Lines of Arizona’s Opioid Epidemic  The Imprint",
       "query": "\"child welfare\" \"substance exposed newborn\""
+    },
+    {
+      "title": "Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges - KFF",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeGdTM3Z4UVpjd2UzVU9xTGdEUGZiS3JpcWRFUDFmQXlwSDdFSENFd1NwWVMteEpWX2dwN040cDFzVjh6OHU1ZmVVWTVmM2ZHbTVTdU5GM19xcmJ0alk5VThPODFrTjY2UDZyQ0E5Sk5IX2Z6cWFTR0ZFeUJYMDNWbDBuZnAwSW00WVNPZ25KN3BsczJoZEM5UDdXSjhMS0d5ZXNrS1RUZ2g2QUo0SGZEV1UxRmJGeHBDWmc?oc=5",
+      "source": "KFF",
+      "published": "Wed, 23 Dec 2026 16:42:40 GMT",
+      "summary": "Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges  KFF",
+      "query": "\"substance use disorder\" treatment OR policy"
     },
     {
       "title": "ACLU, New Mexico lawmakers petition state Supreme Court to block infant-removal policy - Source New Mexico",
@@ -43,6 +51,14 @@
       "published": "Wed, 16 Dec 2026 17:04:07 GMT",
       "summary": "UAMS Researcher Finds Childcare Largely Unavailable at Substance Use Disorder Treatment Centers  UAMS News",
       "query": "\"substance use disorder\" treatment OR policy"
+    },
+    {
+      "title": "What’s the latest on 7-OH and kratom availability and addiction care? - Michigan Medicine",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnNiOENvb1BfekxlSG1VSXBNTU92aWFaQUp0MlpmR19ZSUVQUWtTNk04Sk5SQlZYZmVYeGZuVFM5QlF1WjZ1REkwaDVnZEhTc09UOWduVV9BNHc3VFg3MnJOck4wNVU5cmlxZU13Y055YVlXWEpqQVZTNlBWN3g3NHRxMGpXanhFWFpmd2U0czJjY1M5WEVJdVFjWmxxS0d6ck5WZUdHZw?oc=5",
+      "source": "Michigan Medicine",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "summary": "What’s the latest on 7-OH and kratom availability and addiction care?  Michigan Medicine",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
     },
     {
       "title": "New program aims to give ‘hope’ to addiction recovering parents - Local 3 News",
@@ -125,14 +141,6 @@
       "query": "\"co-parenting\" addiction recovery"
     },
     {
-      "title": "Recovery Center offers treatment, hope for people with substance use disorder - American Hospital Association",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZW55eDBwOEhHZG9rdWhhekNFeUlYdXVXY0l0a0NXWmhsbFRIcXBHU05PN0NBLWgtYjFhQzNacGp2RXFSVERlNTctTFlJOGtjS0xMbTM0czVEWmd3VlZmZEJYQXAwTUk0TnJZMVZkbFhNTFQyYXZSUHo3Nno0QWg2cEJqQk1rYkRMUURyb1FwaGVLcnd4VFQySV9GNnhxalEwTTl2UHpJYmNfYXJOQ19EaU9kaU9KQ1lKbERJ?oc=5",
-      "source": "American Hospital Association",
-      "published": "Tue, 13 Oct 2026 20:02:06 GMT",
-      "summary": "Recovery Center offers treatment, hope for people with substance use disorder  American Hospital Association",
-      "query": "\"substance use disorder\" treatment OR policy"
-    },
-    {
       "title": "The Opioid Crisis: Federal Policy Approaches to Reduce Supply, Demand, and Harm - Congressional Budget Office (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CeFFrSkxzSHd2dzF0QXQ4MnEwdUhZSVdNRUNyb0JTeHA2cFRpSGhwNV9RaE5hSHR2bEhDelNOaEVpSHpVUEZiXzNIWHg3QQ?oc=5",
       "source": "Congressional Budget Office (.gov)",
@@ -203,14 +211,6 @@
       "published": "Tue, 03 Jun 2025 07:00:00 GMT",
       "summary": "Millions of U.S. kids live with parents with substance use disorders  NIH (.gov)",
       "query": "\"parental substance use\" child welfare"
-    },
-    {
-      "title": "Family advice: I want my ex-wife to know I've changed. It might do more harm than good. - Slate",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUERXelJITy1WbklITWRRRlB3MERhU1paYWRIVTN2bEQ5WkNNVmdiZXBDQ25xZ1pCMHJ6NG1xUGhuNWlLcXdjakRDUXdHOXJHUFVnbU15clNFSUFYTm9Od2pXb0FBaUdpd25rZ0VyaGw4Y2cwQk9wRi1XQ25LSTdTdHRHblhxUENtUldJ?oc=5",
-      "source": "Slate",
-      "published": "Tue, 02 Sep 2025 07:00:00 GMT",
-      "summary": "Family advice: I want my ex-wife to know I've changed. It might do more harm than good.  Slate",
-      "query": "\"co-parenting\" addiction recovery"
     },
     {
       "title": "Family lawyers urge reform as cohabitation consultation closes - Family Law publishers",
