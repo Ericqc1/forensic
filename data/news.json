@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:52:58.100702+00:00",
+  "generated_at": "2026-12-29T19:30:02.720793+00:00",
   "label": "News",
   "count": 40,
   "errors": [],
@@ -24,7 +24,7 @@
       "title": "Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges - KFF",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeGdTM3Z4UVpjd2UzVU9xTGdEUGZiS3JpcWRFUDFmQXlwSDdFSENFd1NwWVMteEpWX2dwN040cDFzVjh6OHU1ZmVVWTVmM2ZHbTVTdU5GM19xcmJ0alk5VThPODFrTjY2UDZyQ0E5Sk5IX2Z6cWFTR0ZFeUJYMDNWbDBuZnAwSW00WVNPZ25KN3BsczJoZEM5UDdXSjhMS0d5ZXNrS1RUZ2g2QUo0SGZEV1UxRmJGeHBDWmc?oc=5",
       "source": "KFF",
-      "published": "Wed, 23 Dec 2026 16:42:40 GMT",
+      "published": "Wed, 23 Dec 2026 16:43:09 GMT",
       "summary": "Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges  KFF",
       "query": "\"substance use disorder\" treatment OR policy"
     },
@@ -77,6 +77,22 @@
       "query": "\"child welfare\" \"substance exposed newborn\""
     },
     {
+      "title": "Banyan Treatment Centers Announces Relocation of Boca Raton Facility to Expanded Palm Beach County Location - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOHh1MWNWLTV3SDc4R0FmWkZyczNLVHNCc3o4MERVbS1qUEZYS2tMeDhnYkN5bWRSMEF6QnZZeS1kTmZyNlhMbEtEVXZPZXhpRVVpZWN6MklzY3RKZmZ1S0xvOTNfdGl3VUNDOEViUDBpa2tGQU53bHNWU0RWSlhsdVRaNmZuZUNtVlg2WE50MWkzRzUtQVhqajNRbmRDdFc1MGh0aHpuY3lqWmNKRGppeFg0aVExV2RNd1lCaHNHY3RkQ2JJUExPUThKcWxHQlFjNldmSjR6XzJXQThkVm5RU01KNzhMWlpoRFNaSXFpQTRlcDBpS2c?oc=5",
+      "source": "The Detroit News",
+      "published": "Tue, 29 Dec 2026 15:32:04 GMT",
+      "summary": "Banyan Treatment Centers Announces Relocation of Boca Raton Facility to Expanded Palm Beach County Location  The Detroit News",
+      "query": "\"substance use disorder\" treatment OR policy"
+    },
+    {
+      "title": "3 questions about drug and addiction policy to watch - STAT",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGRNb0RWTmlwQkhTczdVRGZ3M095eno5MldwOG92aEV2NnhyNHg3UjliZFl1SzVHUW56ZUhvRWg1Zlk1MjBWQmdkOVR5OW1Uc1ZpSXhteHdYNWZVWU9TdEdLTVpYMUsxWGNPLXUyRlpwM2xjTlJkR1VrNkJCMWJMSHlnWWhpZjduQnN3Vm1ZUkF3aUlkTVNyR2FR?oc=5",
+      "source": "STAT",
+      "published": "Tue, 29 Dec 2026 09:34:38 GMT",
+      "summary": "3 questions about drug and addiction policy to watch  STAT",
+      "query": "\"addiction treatment\" policy OR access OR insurance"
+    },
+    {
       "title": "Georgia Child Welfare Director Testifies in School Shooting Case - The Imprint",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRTRLc2o1MnhnQUpxS3Qxdkp6SlhIVlVRaUlXNTBDbEVCTkpyeUQ0a2Ftc0VTU2ppUnd3SzlsejJHeEszRm1PZW8yLXVSQ3FUOFFVZW9ZMnh3Z0w5dkV3ZlczOUtnWHNLTTNhREZnc1IxOUxqVkJNV3k3TUFSczNTTUtLQ3pvd3JFU2xoT19feUFzNlNwUlFkbXNyMVU3YjBvWmJJR2k4TQ?oc=5",
       "source": "The Imprint",
@@ -115,14 +131,6 @@
       "published": "Tue, 17 Feb 2026 12:28:22 GMT",
       "summary": "Several ICE agents were arrested in recent months, showing risk of misconduct | The Associated Press  www.ap.org",
       "query": "\"domestic violence\" \"substance abuse\" custody -Sia -celebrity"
-    },
-    {
-      "title": "The Correctional Case for Treating Opioid Addiction: Safety, Staffing, and Successful Reentry - R Street Institute",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90aW12d3ZRSEdEX1FLTkpxN2ZmcjlWT3lxdnVwcUFVeC1DaHduZG9HRTBvZ0NjSDRjZjdfWnRBNXhwb1UycjdXQ3dYSVIzZ013R2dlczZTV3VHYXlvVlVJbThB?oc=5",
-      "source": "R Street Institute",
-      "published": "Tue, 15 Dec 2026 18:04:35 GMT",
-      "summary": "The Correctional Case for Treating Opioid Addiction: Safety, Staffing, and Successful Reentry  R Street Institute",
-      "query": "\"addiction treatment\" policy OR access OR insurance"
     },
     {
       "title": "Insurance fraud crackdowns placing stress on mental health, addiction treatment facilities - WHIO TV",
@@ -221,20 +229,20 @@
       "query": "\"family law reform\""
     },
     {
-      "title": "Shapiro Administration’s Substance Use Disorder Treatment Locator Tool - Commonwealth of Pennsylvania (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHVIRlRsWkZlVVRMM3ZaaTFIMERVTU53T0JXS2xQSUVFSjhXSWZPdzc4Zk40NFR1OWdMdlRQMF9EWExtNWhTSnN5VW42eTQxeHFBS29kLVBKa0FQcGV4Y0ZTbEFRdnY2cTR3REE2S0VjeDU1VXZxd282cHYxc1plSGhwTWUwYU5ua3Z0dlpBYXZXS2JJcURBRHc0bXBHcDJaZTlxTzVHaVdGUQ?oc=5",
-      "source": "Commonwealth of Pennsylvania (.gov)",
-      "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-      "summary": "Shapiro Administration’s Substance Use Disorder Treatment Locator Tool  Commonwealth of Pennsylvania (.gov)",
-      "query": "\"substance use disorder\" treatment OR policy"
-    },
-    {
       "title": "A state gave sheriffs 20% of its opioid settlement cash. We followed the money - STAT",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTnRuNF9PMWd0MUZLMTZza1gtamJ4VUhLM1NwWTlLX2p4ZzF3ZFJad1hDYkVBTElwNGgteUZ3VTZDWi02RFZiZ1VqUEpGLWQtc3pfQTg4N2hnaWdXTTRFSmRIQXBUVXIzWmtmR3lrS0N1eDg5V3RZTGNScDhQN3BiV2NzdVozRENfcWJjRDFOMTdkQXR0VkowM3JzaVd3ZmlxUU1Fa0dnUS1wajc3eGJDYVJXVFh5Qkpw?oc=5",
       "source": "STAT",
       "published": "Thu, 27 Aug 2026 07:00:00 GMT",
       "summary": "A state gave sheriffs 20% of its opioid settlement cash. We followed the money  STAT",
       "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
+    },
+    {
+      "title": "Bouayach Urges Family Law Reform to Keep Pace With Social Changes - Morocco World News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNkxtTGlVMW1YOTIzUlZHVmMxOWdNSndTS0RRS1JGNU5hRXl3ZlJjT1hEMUdMSFRUT2tGUE9Md3pWMHB3RjY1UG1HZkRWTDB0UmhsV01NX080MElVX1lFUVgtYnJZR3BETDM1d1p6S1NFbXZUWDczc25ZV2lGRnVJYUV2ajc5ZnFGY3E5WTJzajlLSDd1ZGtNQkw4aVg5MGxDRUtleW9HNlM1YmRPeFNJVi1yV0g?oc=5",
+      "source": "Morocco World News",
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "summary": "Bouayach Urges Family Law Reform to Keep Pace With Social Changes  Morocco World News",
+      "query": "\"family law reform\""
     },
     {
       "title": "Children Living with Parents Who Have a Substance Use Disorder - SAMHSA (.gov)",
@@ -291,14 +299,6 @@
       "published": "Thu, 16 Jul 2026 07:00:00 GMT",
       "summary": "New Mexico local governments lag in spending opioid settlement funds, new report finds  Source New Mexico",
       "query": "\"opioid settlement\" OR \"opioid crisis\" policy"
-    },
-    {
-      "title": "African Rights Advocates Coordinate Response to Family Law Backlash - Inter Press Service",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmtmaDBsY2pzbG5yaUNmaGZzRE9tVGV6TFh4UTBteWUxZjU0amdKdWpweFJpNTQ2ZnNURE1nOXo5ZkFDa0Vkb0dLZGs2UzZqd0Z4NVdSNmNrSjR0Njl5RkNRLU9LZmFUc1lFS2pOdjBkZmNxMm11bXRnSGJfbjBTVXVzQnhBN2c3OUo2amZpWHRkX2VLZlVrODBKUTdLRmJNSkE?oc=5",
-      "source": "Inter Press Service",
-      "published": "Thu, 13 Aug 2026 07:00:00 GMT",
-      "summary": "African Rights Advocates Coordinate Response to Family Law Backlash  Inter Press Service",
-      "query": "\"family law reform\""
     },
     {
       "title": "Journalists: New Data to Investigate the Consequences of Hospital Drug Testing at Childbirth - The Marshall Project",

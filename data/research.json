@@ -1,17 +1,9 @@
 {
-  "generated_at": "2026-12-28T21:53:07.975600+00:00",
+  "generated_at": "2026-12-29T19:30:12.545728+00:00",
   "label": "Peer-Reviewed Research",
   "count": 40,
   "errors": [],
   "items": [
-    {
-      "title": "Alcohol, cannabis use, and depression histories as markers of suicide attempts and medically serious suicide attempts: a longitudinal cohort study in Brazil.",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43169012/",
-      "journal": "Lancet regional health. Americas",
-      "authors": "Damiano RF, Pan PM, Caye A et al.",
-      "published": "2027 Mar",
-      "query": "children of parents with substance use disorder"
-    },
     {
       "title": "Examining utilization of Peer Recovery Support Services in a child welfare system: Characteristics associated with enrollment, treatment initiation, and successful program completion.",
       "link": "https://pubmed.ncbi.nlm.nih.gov/42893771/",
@@ -99,6 +91,14 @@
       "authors": "Hasanat NU, Marvianto RD, Sidqi AFRA",
       "published": "2026 Nov",
       "query": "co-occurring disorders family therapy"
+    },
+    {
+      "title": "Parental Incarceration in Childhood and Mental Disorders in Adulthood: A Systematic Review and Meta-Analysis of Observational Studies.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43252209/",
+      "journal": "Cureus",
+      "authors": "Papasideri V, Chatziioannou SS, Papasideri E et al.",
+      "published": "2026 Nov",
+      "query": "children of parents with substance use disorder"
     },
     {
       "title": "Perinatal Insights Into Parenting, Pathways, and Addiction (PIPPA): Protocol for a Longitudinal, Strengths-Based Study in Flanders, Belgium.",
